@@ -36,7 +36,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-28,Bank Pekao,bank-pekao,25.0,%
 2026-11-28,Baseus,baseus,4.0,%
 2026-11-28,BasicLab,basiclab,2.0,%
-2026-11-28,BeDiet,bediet,8.0,%
+2026-11-28,BeDiet,bediet,25.0,%
 2026-11-28,BIG STAR,bigstar,25.0,%
 2026-11-28,Bimba Y Lola,bimbaylola,6.0,%
 2026-11-28,Bonprix,bonprix,4.0,%
@@ -51,7 +51,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-28,Carrefour,carrefour,2.0,%
 2026-11-28,Castorama,castorama,2.5,%
 2026-11-28,Ceneo,ceneo,8.0,%
-2026-11-28,CleanWhale,cleanwhale,8.0,%
+2026-11-28,CleanWhale,cleanwhale,25.0,%
 2026-11-28,Cobi,cobi,3.5,%
 2026-11-28,Cocolita,cocolita,3.5,%
 2026-11-28,Colorland,colorland,8.0,%
@@ -59,12 +59,12 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-28,Crocs,crocs,2.0,%
 2026-11-28,Cropp,cropp,4.0,%
 2026-11-28,Cyfrowe.pl,cyfrowe.pl,2.0,%
-2026-11-28,Dedoles,dedoles,8.0,%
+2026-11-28,Dedoles,dedoles,25.0,%
 2026-11-28,DeLonghi,delonghi,3.0,%
 2026-11-28,Dermacol,dermacol,3.0,%
 2026-11-28,Desigual,desigual,7.7,%
 2026-11-28,DHgate,dhgate,2.0,%
-2026-11-28,DHL,dhl,25.0,%
+2026-11-28,DHL,dhl,8.0,%
 2026-11-28,Diablo Chairs,diablochairs,4.0,%
 2026-11-28,Disney+,disneyplus,25.0,%
 2026-11-28,Drogeria.pl,drogeria.pl,3.0,%
@@ -130,7 +130,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-28,Kinguin,kinguin,10.0,%
 2026-11-28,Kiwi,kiwi,1.5,%
 2026-11-28,Komputronik,komputronik,1.5,%
-2026-11-28,Konesso,konesso,8.0,%
+2026-11-28,Konesso,konesso,25.0,%
 2026-11-28,Kubenz,kubenz,2.76,%
 2026-11-28,Kubota,kubota,4.5,%
 2026-11-28,KurJerzy.pl,kurjerzy.pl,3.0,%
@@ -186,9 +186,9 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-28,Philips,philips,4.0,%
 2026-11-28,Philips Hue,philips-hue,7.0,%
 2026-11-28,Pitbull,pitbull,5.0,%
-2026-11-28,Play,play,8.0,%
-2026-11-28,Pleso,plesotherapy,8.0,%
-2026-11-28,Plus,plus,8.0,%
+2026-11-28,Play,play,25.0,%
+2026-11-28,Pleso,plesotherapy,25.0,%
+2026-11-28,Plus,plus,25.0,%
 2026-11-28,Preply,preply,25.0,%
 2026-11-28,Primodo,primodo,5.0,%
 2026-11-28,PRM,prm,6.0,%
@@ -196,7 +196,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-28,Przyjaciele Kawy,przyjacielekawy,4.0,%
 2026-11-28,Puma,puma,3.0,%
 2026-11-28,PWN,pwn,2.7,%
-2026-11-28,Pyszne.pl,pyszne,25.0,%
+2026-11-28,Pyszne.pl,pyszne,2.0,%
 2026-11-28,Radisson Hotels,radissonhotels,2.0,%
 2026-11-28,Recman,recman,5.0,%
 2026-11-28,RedBull Mobile,redbullmobile,25.0,%
@@ -212,7 +212,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-28,SharkNinja,ninja,20.0,%
 2026-11-28,Sinsay,sinsay,5.0,%
 2026-11-28,Skechers,skechers,8.5,%
-2026-11-28,SkyShowtime,skyshowtime,8.0,%
+2026-11-28,SkyShowtime,skyshowtime,25.0,%
 2026-11-28,Smyk,smyk,1.26,%
 2026-11-28,Sony.pl,sony,5.0,%
 2026-11-28,SportStyleStory,sportstylestory,6.0,%
@@ -249,13 +249,13 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-28,Vobis,vobis,1.0,%
 2026-11-28,Wolt,wolt,25.0,%
 2026-11-28,Wrangler,wrangler,10.0,%
-2026-11-28,x-kom,x-kom,8.0,%
+2026-11-28,x-kom,x-kom,25.0,%
 2026-11-28,Xiaomi,mi,1.0,%
 2026-11-28,xlmoto,xlmoto,4.0,%
 2026-11-28,Yanosik,yanosik,3.0,%
 2026-11-28,Yope,yope,7.0,%
 2026-11-28,Yves Rocher,yves-rocher,5.0,%
-2026-11-28,Zalando,zalando.pl,25.0,%
+2026-11-28,Zalando,zalando.pl,8.0,%
 2026-11-28,Zelmer,zelmer,3.3,%
 2026-11-28,Znak,znak,3.0,%
 2026-11-28,ZooFaster,krakvet,2.0,%
