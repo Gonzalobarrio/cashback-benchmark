@@ -28,15 +28,15 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-29,ALAB Laboratoria,alab-laboratoria,6.0,%
 2026-11-29,Alibaba,alibaba.com,4.0,%
 2026-11-29,Alpine Pro,alpinepro,4.8,%
-2026-11-29,Amazon,amazon,,%
+2026-11-29,Amazon,amazon,8.0,%
 2026-11-29,Audioteka,audioteka,2.5,%
 2026-11-29,AUTODOC,autodoc,7.0,%
 2026-11-29,AXA Partners,axa-partners,15.0,%
 2026-11-29,Banggood,banggood,6.5,%
-2026-11-29,Bank Pekao,bank-pekao,,%
+2026-11-29,Bank Pekao,bank-pekao,8.0,%
 2026-11-29,Baseus,baseus,4.0,%
 2026-11-29,BasicLab,basiclab,2.0,%
-2026-11-29,BeDiet,bediet,,%
+2026-11-29,BeDiet,bediet,8.0,%
 2026-11-29,BIG STAR,bigstar,8.0,%
 2026-11-29,Bimba Y Lola,bimbaylola,6.0,%
 2026-11-29,Bonprix,bonprix,4.0,%
@@ -45,12 +45,12 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-29,Brasty,brasty,2.0,%
 2026-11-29,Bricoman,bricoman,6.0,%
 2026-11-29,Bricomarche,bricomarche,3.5,%
-2026-11-29,Brooks,brooks,,%
+2026-11-29,Brooks,brooks,8.0,%
 2026-11-29,Byrokko,byrokko,8.0,%
-2026-11-29,Canal Plus,canalplus,,%
+2026-11-29,Canal Plus,canalplus,8.0,%
 2026-11-29,Carrefour,carrefour,2.0,%
 2026-11-29,Castorama,castorama,2.5,%
-2026-11-29,Ceneo,ceneo,8.0,%
+2026-11-29,Ceneo,ceneo,,%
 2026-11-29,CleanWhale,cleanwhale,8.0,%
 2026-11-29,Cobi,cobi,3.5,%
 2026-11-29,Cocolita,cocolita,3.5,%
@@ -187,9 +187,9 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-29,Philips Hue,philips-hue,7.0,%
 2026-11-29,Pitbull,pitbull,5.0,%
 2026-11-29,Play,play,8.0,%
-2026-11-29,Pleso,plesotherapy,,%
-2026-11-29,Plus,plus,,%
-2026-11-29,Preply,preply,,%
+2026-11-29,Pleso,plesotherapy,8.0,%
+2026-11-29,Plus,plus,8.0,%
+2026-11-29,Preply,preply,8.0,%
 2026-11-29,Primodo,primodo,5.0,%
 2026-11-29,PRM,prm,6.0,%
 2026-11-29,Proton VPN,protonvpn,70.0,%
@@ -199,7 +199,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-29,Pyszne.pl,pyszne,25.0,%
 2026-11-29,Radisson Hotels,radissonhotels,2.0,%
 2026-11-29,Recman,recman,5.0,%
-2026-11-29,RedBull Mobile,redbullmobile,,%
+2026-11-29,RedBull Mobile,redbullmobile,8.0,%
 2026-11-29,Regatta,regatta,3.0,%
 2026-11-29,Renee,renee,3.0,%
 2026-11-29,Reporter Young,reporteryoung,1.5,%
@@ -212,7 +212,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-29,SharkNinja,ninja,20.0,%
 2026-11-29,Sinsay,sinsay,5.0,%
 2026-11-29,Skechers,skechers,8.5,%
-2026-11-29,SkyShowtime,skyshowtime,,%
+2026-11-29,SkyShowtime,skyshowtime,8.0,%
 2026-11-29,Smyk,smyk,1.26,%
 2026-11-29,Sony.pl,sony,8.0,%
 2026-11-29,SportStyleStory,sportstylestory,6.0,%
@@ -220,7 +220,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-29,Streetstyle24,streetstyle24,4.5,%
 2026-11-29,Stylevana,stylevana,3.0,%
 2026-11-29,Sun & Snow,sun-and-snow,4.5,%
-2026-11-29,Surfshark,surfshark,,%
+2026-11-29,Surfshark,surfshark,8.0,%
 2026-11-29,Świat supli,swiatsupli,2.5,%
 2026-11-29,Tagomago,tagomago,3.0,%
 2026-11-29,Tanie-opony.pl,tanie-opony.pl,1.8,%
@@ -237,11 +237,11 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-29,Ucando,ucando,4.0,%
 2026-11-29,Udemy,udemy,5.0,%
 2026-11-29,Under Armour,under-armour,6.0,%
-2026-11-29,Unisono,unisono,,%
+2026-11-29,Unisono,unisono,8.0,%
 2026-11-29,uPacjenta,upacjenta,3.36,%
 2026-11-29,Van Graaf,vangraaf,7.0,%
 2026-11-29,Vans,vans,8.0,%
-2026-11-29,Vasco Electronics,vascoelectronics,,%
+2026-11-29,Vasco Electronics,vascoelectronics,8.0,%
 2026-11-29,Venezia,venezia,2.5,%
 2026-11-29,Victoria's Secret,victorias-secret,3.0,%
 2026-11-29,VidaXL,vidaxl,2.5,%
@@ -249,13 +249,13 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-29,Vobis,vobis,1.0,%
 2026-11-29,Wolt,wolt,8.0,%
 2026-11-29,Wrangler,wrangler,10.0,%
-2026-11-29,x-kom,x-kom,,%
+2026-11-29,x-kom,x-kom,8.0,%
 2026-11-29,Xiaomi,mi,1.0,%
 2026-11-29,xlmoto,xlmoto,4.0,%
 2026-11-29,Yanosik,yanosik,3.0,%
 2026-11-29,Yope,yope,7.0,%
 2026-11-29,Yves Rocher,yves-rocher,5.0,%
-2026-11-29,Zalando,zalando.pl,,%
+2026-11-29,Zalando,zalando.pl,8.0,%
 2026-11-29,Zelmer,zelmer,3.3,%
 2026-11-29,Znak,znak,3.0,%
 2026-11-29,ZooFaster,krakvet,2.0,%
