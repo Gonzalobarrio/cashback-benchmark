@@ -2,7 +2,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-30,AliExpress,aliexpress,25.0,%
 2026-11-30,Allegro,allegro,2.0,%
 2026-11-30,Answear,answear,3.0,%
-2026-11-30,Decathlon,decathlon,2.0,%
+2026-11-30,Decathlon,decathlon,1.0,%
 2026-11-30,Empik,empik,1.6,%
 2026-11-30,Lounge by Zalando,zalando-lounge,10.0,%
 2026-11-30,MediaMarkt,mediamarkt,4.0,%
@@ -70,15 +70,15 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-30,Drogeria.pl,drogeria.pl,3.0,%
 2026-11-30,Dstreet,dstreet,9.0,%
 2026-11-30,Dyson,dyson,2.5,%
-2026-11-30,E-Kwiaty,e-kwiaty,4.0,%
+2026-11-30,E-Kwiaty,e-kwiaty,,no cashback
 2026-11-30,e-torty,e-torty,10.0,%
-2026-11-30,eBilet,ebilet,0.5,%
+2026-11-30,eBilet,ebilet,,no cashback
 2026-11-30,Egmont,egmont,3.6,%
 2026-11-30,Electrolux,electrolux,2.0,%
 2026-11-30,Eltrox,eltrox,15.0,%
 2026-11-30,EMP,emp,7.0,%
 2026-11-30,Empik Foto,empikfoto,10.0,%
-2026-11-30,Endo,endo,9.0,%
+2026-11-30,Endo,endo,,no cashback
 2026-11-30,eobuwie,eobuwie,4.0,%
 2026-11-30,Erli,erli,3.5,%
 2026-11-30,ESET,eset,8.5,%
@@ -255,7 +255,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-11-30,Yanosik,yanosik,3.0,%
 2026-11-30,Yope,yope,7.0,%
 2026-11-30,Yves Rocher,yves-rocher,5.0,%
-2026-11-30,Zalando,zalando.pl,,%
+2026-11-30,Zalando,zalando.pl,15.0,%
 2026-11-30,Zelmer,zelmer,3.3,%
 2026-11-30,Znak,znak,3.0,%
 2026-11-30,ZooFaster,krakvet,2.0,%

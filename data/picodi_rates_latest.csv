@@ -11,10 +11,10 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-11-30,RTV Euro AGD,rtveuro,1.8,up_to_%,https://www.picodi.com/pl/rtveuroagd/offers
 2026-11-30,Lidl,lidl,1.8,%,https://www.picodi.com/pl/lidl/offers
 2026-11-30,Leroy Merlin,leroymerlin,4.1,%,https://www.picodi.com/pl/leroy-merlin/offers
-2026-11-30,CCC,ccc,5.0,%,https://www.picodi.com/pl/ccc/offers
+2026-11-30,CCC,ccc,2.7,%,https://www.picodi.com/pl/ccc/offers
 2026-11-30,Hebe,hebe,1.8,%,https://www.picodi.com/pl/hebe/offers
 2026-11-30,OBI,obi,1.5,%,https://www.picodi.com/pl/obi/offers
-2026-11-30,Adidas,adidas,8.5,up_to_%,https://www.picodi.com/pl/adidas-pl/offers
+2026-11-30,Adidas,adidas,3.2,up_to_%,https://www.picodi.com/pl/adidas-pl/offers
 2026-11-30,Sephora,sephora,5.8,up_to_%,https://www.picodi.com/pl/sephora/offers
 2026-11-30,Douglas,douglas,3.0,up_to_%,https://www.picodi.com/pl/douglas/offers
 2026-11-30,home&you,home-you,1.2,up_to_%,https://www.picodi.com/pl/home-you/offers
@@ -25,7 +25,7 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-11-30,Agoda,agoda,1.8,%,https://www.picodi.com/pl/agoda/offers
 2026-11-30,Airalo,airalo,3.5,up_to_%,https://www.picodi.com/pl/airalo/offers
 2026-11-30,AirHelp,airhelp,4.5,%,https://www.picodi.com/pl/air-help/offers
-2026-11-30,ALAB Laboratoria,alab-laboratoria,4.8,%,https://www.picodi.com/pl/alablaboratoria/offers
+2026-11-30,ALAB Laboratoria,alab-laboratoria,50.0,%,https://www.picodi.com/pl/alablaboratoria/offers
 2026-11-30,Alibaba,alibaba.com,2.9,up_to_%,https://www.picodi.com/pl/alibaba/offers
 2026-11-30,Alpine Pro,alpinepro,2.4,%,https://www.picodi.com/pl/alpinepro/offers
 2026-11-30,Amazon,amazon,3.0,up_to_%,https://www.picodi.com/pl/amazon-com/offers
@@ -42,7 +42,7 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-11-30,Bonprix,bonprix,1.2,%,https://www.picodi.com/pl/bonprix/offers
 2026-11-30,Born2Be,born2be,1.8,%,https://www.picodi.com/pl/born2be/offers
 2026-11-30,Brainmarket,brainmarket,,not_found,
-2026-11-30,Brasty,brasty,,not_found,
+2026-11-30,Brasty,brasty,1.8,up_to_%,https://www.picodi.com/pl/brasty/offers
 2026-11-30,Bricoman,bricoman,,not_found,
 2026-11-30,Bricomarche,bricomarche,,not_found,
 2026-11-30,Brooks,brooks,,not_found,

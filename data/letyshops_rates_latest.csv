@@ -9,7 +9,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-11-30,Temu,temu,5.5,%,False,https://letyshops.com/pl/shops/temu
 2026-11-30,SHEIN,shein,5.0,%,False,https://letyshops.com/pl/shops/shein-pl
 2026-11-30,RTV Euro AGD,rtveuro,3.0,%,False,https://letyshops.com/pl/shops/rtv-euro-agd
-2026-11-30,Lidl,lidl,0.75,%,False,https://letyshops.com/pl-en/shops/lidl-pl
+2026-11-30,Lidl,lidl,0.75,%,False,https://letyshops.com/pl/shops/lidl-pl
 2026-11-30,Leroy Merlin,leroymerlin,1.75,%,False,https://letyshops.com/pl/shops/leroy-merlin
 2026-11-30,CCC,ccc,3.0,%,False,https://letyshops.com/pl-en/shops/ccc-pl
 2026-11-30,Hebe,hebe,4.0,%,False,https://letyshops.com/pl-en/shops/hebe
@@ -28,7 +28,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-11-30,ALAB Laboratoria,alab-laboratoria,4.6,%,False,https://letyshops.com/pl/shops/alab-laboratoria-pl
 2026-11-30,Alibaba,alibaba.com,,no cashback,False,
 2026-11-30,Alpine Pro,alpinepro,4.0,%,False,https://letyshops.com/pl/shops/alpinepro-pl
-2026-11-30,Amazon,amazon,5.0,%,False,https://letyshops.com/pl-en/shops/amazon-pl
+2026-11-30,Amazon,amazon,5.0,%,False,https://letyshops.com/pl/shops/amazon-pl
 2026-11-30,Audioteka,audioteka,,not_found,False,
 2026-11-30,AUTODOC,autodoc,5.0,%,False,https://letyshops.com/pl/shops/autodoc-pl
 2026-11-30,AXA Partners,axa-partners,,not_found,False,
@@ -69,7 +69,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-11-30,Disney+,disneyplus,1.7,%,False,https://letyshops.com/pl/shops/disney
 2026-11-30,Drogeria.pl,drogeria.pl,4.0,%,False,https://letyshops.com/pl/shops/drogeria-pl
 2026-11-30,Dstreet,dstreet,4.5,%,False,https://letyshops.com/pl/shops/dstreet
-2026-11-30,Dyson,dyson,2.4,%,False,https://letyshops.com/pl/shops/dyson-pl
+2026-11-30,Dyson,dyson,2.4,%,False,https://letyshops.com/pl-en/shops/dyson-pl
 2026-11-30,E-Kwiaty,e-kwiaty,3.0,%,False,https://letyshops.com/pl/shops/e-kwiaty-pl
 2026-11-30,e-torty,e-torty,7.5,%,False,https://letyshops.com/pl/shops/e-torty-pl
 2026-11-30,eBilet,ebilet,0.6,%,False,https://letyshops.com/pl/shops/ebilet-pl
@@ -79,7 +79,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-11-30,EMP,emp,3.5,%,False,https://letyshops.com/pl/shops/emp-pl
 2026-11-30,Empik Foto,empikfoto,5.0,%,False,https://letyshops.com/pl/shops/empikfoto-pl
 2026-11-30,Endo,endo,,no cashback,False,
-2026-11-30,eobuwie,eobuwie,3.0,%,False,https://letyshops.com/pl/shops/eobuwie-pl
+2026-11-30,eobuwie,eobuwie,3.0,%,False,https://letyshops.com/pl-en/shops/eobuwie-pl
 2026-11-30,Erli,erli,2.2,%,False,https://letyshops.com/pl-en/shops/erli
 2026-11-30,ESET,eset,6.0,%,False,https://letyshops.com/pl/shops/eset-pl
 2026-11-30,eSky,esky,1.75,%,False,https://letyshops.com/pl/shops/esky
@@ -147,7 +147,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-11-30,LOT,lot,,not_found,False,
 2026-11-30,Lufthansa,lufthansa,1.25,%,False,https://letyshops.com/pl/shops/lufthansa-pl
 2026-11-30,LycaMobile,lyca-mobile,,no cashback,False,
-2026-11-30,Mamyito,mamyito,4.0,%,False,https://letyshops.com/pl/shops/mamyito-pl
+2026-11-30,Mamyito,mamyito,2.8,%,False,https://letyshops.com/pl/shops/mamyito-pl
 2026-11-30,Mango Outlet,mango-outlet,,not_found,False,
 2026-11-30,Marilyn,marilyn,,not_found,False,
 2026-11-30,Max Elektro,maxelektro,2.0,%,False,https://letyshops.com/pl/shops/maxelektro
