@@ -36,7 +36,6 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-01,Bank Pekao,bank-pekao,,not_found,False,
 2026-12-01,Baseus,baseus,2.0,%,False,https://letyshops.com/pl/shops/baseus-pl
 2026-12-01,BasicLab,basiclab,,no cashback,False,
-2026-12-01,BeDiet,bediet,,no cashback,False,
 2026-12-01,BIG STAR,bigstar,3.5,%,False,https://letyshops.com/pl/shops/big-star-pl
 2026-12-01,Bimba Y Lola,bimbaylola,,not_found,False,
 2026-12-01,Bonprix,bonprix,6.0,%,False,https://letyshops.com/pl/shops/bonprix-pl
@@ -51,7 +50,6 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-01,Carrefour,carrefour,1.5,%,False,https://letyshops.com/pl/shops/carrefour-pl
 2026-12-01,Castorama,castorama,2.0,%,False,https://letyshops.com/pl/shops/castorama-pl
 2026-12-01,Ceneo,ceneo,,not_found,False,
-2026-12-01,CleanWhale,cleanwhale,,not_found,False,
 2026-12-01,Cobi,cobi,1.75,%,False,https://letyshops.com/pl/shops/cobi-pl
 2026-12-01,Cocolita,cocolita,3.5,%,False,https://letyshops.com/pl/shops/cocolita-pl
 2026-12-01,Colorland,colorland,,no cashback,False,
@@ -59,7 +57,6 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-01,Crocs,crocs,,no cashback,False,
 2026-12-01,Cropp,cropp,5.0,%,False,https://letyshops.com/pl/shops/cropp-pl
 2026-12-01,Cyfrowe.pl,cyfrowe.pl,,not_found,False,
-2026-12-01,Dedoles,dedoles,,not_found,False,
 2026-12-01,DeLonghi,delonghi,4.0,%,False,https://letyshops.com/pl/shops/delonghi-pl
 2026-12-01,Dermacol,dermacol,,not_found,False,
 2026-12-01,Desigual,desigual,3.8,%,False,https://letyshops.com/pl/shops/desigual-pl
@@ -75,7 +72,6 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-01,eBilet,ebilet,0.6,%,False,https://letyshops.com/pl/shops/ebilet-pl
 2026-12-01,Egmont,egmont,3.25,%,False,https://letyshops.com/pl/shops/egmont
 2026-12-01,Electrolux,electrolux,2.0,%,False,https://letyshops.com/pl/shops/electrolux-pl
-2026-12-01,Eltrox,eltrox,2.75,%,False,https://letyshops.com/pl/shops/eltrox-pl
 2026-12-01,EMP,emp,3.5,%,False,https://letyshops.com/pl/shops/emp-pl
 2026-12-01,Empik Foto,empikfoto,5.0,%,False,https://letyshops.com/pl/shops/empikfoto-pl
 2026-12-01,Endo,endo,,no cashback,False,
@@ -156,7 +152,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-01,Medicine,wearmedicine,3.0,%,False,https://letyshops.com/pl/shops/medicine-pl
 2026-12-01,Merkury Market,merkurymarket,,no cashback,False,
 2026-12-01,Michael Kors,michaelkors,,no cashback,False,
-2026-12-01,Modivo,modivo.pl,3.5,%,False,https://letyshops.com/pl-en/shops/modivo-pl
+2026-12-01,Modivo,modivo.pl,3.5,%,False,https://letyshops.com/pl/shops/modivo-pl
 2026-12-01,ModnaKiecka.pl,modnakiecka.pl,,not_found,False,
 2026-12-01,Morele.net,morele,0.5,%,False,https://letyshops.com/pl-en/shops/morele-net
 2026-12-01,Mountain Warehouse,mountainwarehouse,3.0,%,False,https://letyshops.com/pl/shops/mountain-warehouse-pl
@@ -164,7 +160,6 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-01,MyHeritage DNA,myheritagedna,,not_found,False,
 2026-12-01,MyProtein,myprotein,3.0,%,False,https://letyshops.com/pl/shops/myprotein-pl
 2026-12-01,NAOKO,naoko,2.8,%,False,https://letyshops.com/pl/shops/naoko-pl
-2026-12-01,Neness,neness,,no cashback,False,
 2026-12-01,NEONAIL,neonail,3.5,%,False,https://letyshops.com/pl/shops/neonail
 2026-12-01,Neonet,neonet,,no cashback,False,
 2026-12-01,New Balance,nbsklep,3.5,%,False,https://letyshops.com/pl/shops/new-balance-pl
@@ -188,7 +183,6 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-01,Pitbull,pitbull,3.5,%,False,https://letyshops.com/pl/shops/pitbull-pl
 2026-12-01,Play,play,2.5,%,False,https://letyshops.com/pl/shops/play-pl
 2026-12-01,Pleso,plesotherapy,,not_found,False,
-2026-12-01,Plus,plus,,no cashback,False,
 2026-12-01,Preply,preply,5.0,%,False,https://letyshops.com/pl/shops/preply
 2026-12-01,Primodo,primodo,,not_found,False,
 2026-12-01,PRM,prm,7.0,%,False,https://letyshops.com/pl/shops/prm-pl
@@ -199,7 +193,6 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-01,Pyszne.pl,pyszne,1.5,%,False,https://letyshops.com/pl-en/shops/pyszne-pl
 2026-12-01,Radisson Hotels,radissonhotels,4.0,%,False,https://letyshops.com/pl/shops/radisson-hotels-pl
 2026-12-01,Recman,recman,,no cashback,False,
-2026-12-01,RedBull Mobile,redbullmobile,,no cashback,False,
 2026-12-01,Regatta,regatta,2.5,%,False,https://letyshops.com/pl/shops/regatta-pl
 2026-12-01,Renee,renee,3.0,%,False,https://letyshops.com/pl-en/shops/renee
 2026-12-01,Reporter Young,reporteryoung,,no cashback,False,
@@ -226,7 +219,6 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-01,Tanie-opony.pl,tanie-opony.pl,1.25,%,False,https://letyshops.com/pl/shops/tanie-opony-pl
 2026-12-01,Tefal,tefal,4.0,%,False,https://letyshops.com/pl/shops/tefal-pl
 2026-12-01,Tescoma,tescoma,,not_found,False,
-2026-12-01,TestDNA,testdna,,not_found,False,
 2026-12-01,Teufel,teufel,,no cashback,False,
 2026-12-01,Top Secret,topsecret,,no cashback,False,
 2026-12-01,Trip.com,trip-com,2.75,%,False,https://letyshops.com/pl/shops/trip-com
@@ -240,7 +232,6 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-01,Unisono,unisono,,not_found,False,
 2026-12-01,uPacjenta,upacjenta,,no cashback,False,
 2026-12-01,Van Graaf,vangraaf,4.5,%,False,https://letyshops.com/pl/shops/van-graaf-pl
-2026-12-01,Vans,vans,,no cashback,False,
 2026-12-01,Vasco Electronics,vascoelectronics,,no cashback,False,
 2026-12-01,Venezia,venezia,,not_found,False,
 2026-12-01,Victoria's Secret,victorias-secret,2.0,%,False,https://letyshops.com/pl/shops/victorias-secret-pl
