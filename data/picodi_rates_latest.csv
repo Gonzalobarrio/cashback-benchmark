@@ -5,7 +5,7 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-12-02,Decathlon,decathlon,1.4,up_to_%,https://www.picodi.com/pl/decathlon/offers
 2026-12-02,Empik,empik,15.0,up_to_%,https://www.picodi.com/pl/empik/offers
 2026-12-02,Lounge by Zalando,zalando-lounge,6.3,up_to_%,https://www.picodi.com/pl/zalando-lounge/offers
-2026-12-02,MediaMarkt,mediamarkt,5.4,up_to_%,https://www.picodi.com/pl/mediamarkt/offers
+2026-12-02,MediaMarkt,mediamarkt,3.9,up_to_%,https://www.picodi.com/pl/mediamarkt/offers
 2026-12-02,Temu,temu,20.7,up_to_%,https://www.picodi.com/pl/temu/offers
 2026-12-02,SHEIN,shein,10.2,up_to_%,https://www.picodi.com/pl/shein/offers
 2026-12-02,RTV Euro AGD,rtveuro,1.8,up_to_%,https://www.picodi.com/pl/rtveuroagd/offers
@@ -45,8 +45,8 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-12-02,Bricoman,bricoman,,not_found,
 2026-12-02,Bricomarche,bricomarche,2.5,%,https://www.picodi.com/pl/bricomarche/offers
 2026-12-02,Brooks,brooks,,not_found,
-2026-12-02,Byrokko,byrokko,2.4,up_to_%,https://www.picodi.com/pl/byrokko/offers
-2026-12-02,Canal Plus,canalplus,,zł,https://www.picodi.com/pl/nc/offers
+2026-12-02,Byrokko,byrokko,,not_found,
+2026-12-02,Canal Plus,canalplus,,not_found,
 2026-12-02,Carrefour,carrefour,,not_found,
 2026-12-02,Castorama,castorama,,not_found,
 2026-12-02,Ceneo,ceneo,,not_found,
