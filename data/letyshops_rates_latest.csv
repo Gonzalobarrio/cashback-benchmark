@@ -42,9 +42,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-03,Born2Be,born2be,3.0,%,False,https://letyshops.com/pl-en/shops/born2be-pl
 2026-12-03,Brainmarket,brainmarket,,not_found,False,
 2026-12-03,Brasty,brasty,0.5,%,False,https://letyshops.com/pl/shops/brasty-pl
-2026-12-03,Bricoman,bricoman,,no cashback,False,
 2026-12-03,Bricomarche,bricomarche,2.4,%,False,https://letyshops.com/pl/shops/bricomarche-pl
-2026-12-03,Brooks,brooks,,not_found,False,
 2026-12-03,Byrokko,byrokko,4.0,%,False,https://letyshops.com/pl/shops/byrokko
 2026-12-03,Canal Plus,canalplus,,no cashback,False,
 2026-12-03,Carrefour,carrefour,1.5,%,False,https://letyshops.com/pl/shops/carrefour-pl
@@ -229,10 +227,8 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-03,Ucando,ucando,2.0,%,False,https://letyshops.com/pl/shops/ucando
 2026-12-03,Udemy,udemy,6.5,%,False,https://letyshops.com/pl/shops/udemy
 2026-12-03,Under Armour,under-armour,2.5,%,False,https://letyshops.com/pl/shops/under-armour-pl
-2026-12-03,Unisono,unisono,,not_found,False,
 2026-12-03,uPacjenta,upacjenta,,no cashback,False,
 2026-12-03,Van Graaf,vangraaf,4.5,%,False,https://letyshops.com/pl/shops/van-graaf-pl
-2026-12-03,Vasco Electronics,vascoelectronics,,no cashback,False,
 2026-12-03,Venezia,venezia,,not_found,False,
 2026-12-03,Victoria's Secret,victorias-secret,2.0,%,False,https://letyshops.com/pl/shops/victorias-secret-pl
 2026-12-03,VidaXL,vidaxl,4.0,%,False,https://letyshops.com/pl/shops/vida-xl
@@ -244,7 +240,6 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-03,Xiaomi,mi,1.0,%,False,https://letyshops.com/pl/shops/xiaomi-pl
 2026-12-03,xlmoto,xlmoto,,not_found,False,
 2026-12-03,Yanosik,yanosik,2.5,%,False,https://letyshops.com/pl/shops/yanosik-pl
-2026-12-03,Yope,yope,,no cashback,False,
 2026-12-03,Yves Rocher,yves-rocher,2.5,%,False,https://letyshops.com/pl/shops/yves-rocher-pl
 2026-12-03,Zalando,zalando.pl,,no cashback,False,
 2026-12-03,Zelmer,zelmer,2.75,%,False,https://letyshops.com/pl/shops/zelmer-pl
@@ -256,6 +251,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-03,4kidspoint,4kidspoint,1.75,%,False,https://letyshops.com/pl/shops/4kidspoint-pl
 2026-12-03,7way,7way,1.75,%,False,https://letyshops.com/pl/shops/7way
 2026-12-03,Orange Flex,orangeflex,,not_found,False,
+2026-12-03,Vasco Electronics,vascoelectronics,,no cashback,False,
 2026-12-03,Your KAYA,yourkaya,,no cashback,False,
 2026-12-03,Airbnb,airbnb,,not_found,False,
 2026-12-03,Carinii,carinii,,no cashback,False,

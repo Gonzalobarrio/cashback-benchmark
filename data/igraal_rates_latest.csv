@@ -14,7 +14,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-03,CCC,ccc,5.0,%
 2026-12-03,Hebe,hebe,5.0,%
 2026-12-03,OBI,obi,2.5,%
-2026-12-03,Adidas,adidas,3.0,%
+2026-12-03,Adidas,adidas,5.0,%
 2026-12-03,Sephora,sephora,7.5,%
 2026-12-03,Douglas,douglas,8.0,%
 2026-12-03,home&you,home-you,2.5,%
@@ -42,14 +42,12 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-03,Born2Be,born2be,3.0,%
 2026-12-03,Brainmarket,brainmarket,1.75,%
 2026-12-03,Brasty,brasty,2.0,%
-2026-12-03,Bricoman,bricoman,6.0,%
 2026-12-03,Bricomarche,bricomarche,3.5,%
-2026-12-03,Brooks,brooks,5.0,%
 2026-12-03,Byrokko,byrokko,8.0,%
 2026-12-03,Canal Plus,canalplus,5.0,%
 2026-12-03,Carrefour,carrefour,2.0,%
 2026-12-03,Castorama,castorama,2.5,%
-2026-12-03,Ceneo,ceneo,3.0,%
+2026-12-03,Ceneo,ceneo,5.0,%
 2026-12-03,Cobi,cobi,3.5,%
 2026-12-03,Cocolita,cocolita,3.5,%
 2026-12-03,Colorland,colorland,8.0,%
@@ -154,7 +152,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-03,Michael Kors,michaelkors,3.0,%
 2026-12-03,Modivo,modivo.pl,3.0,%
 2026-12-03,ModnaKiecka.pl,modnakiecka.pl,4.0,%
-2026-12-03,Morele.net,morele,3.0,%
+2026-12-03,Morele.net,morele,5.0,%
 2026-12-03,Mountain Warehouse,mountainwarehouse,3.0,%
 2026-12-03,Mova,mova,4.2,%
 2026-12-03,MyHeritage DNA,myheritagedna,4.0,%
@@ -165,9 +163,9 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-03,New Balance,nbsklep,2.0,%
 2026-12-03,Nike,nike,5.0,%
 2026-12-03,NordVPN,nordvpn,25.0,%
-2026-12-03,Norton,norton,3.0,%
+2026-12-03,Norton,norton,5.0,%
 2026-12-03,Notino,notino,3.5,%
-2026-12-03,Novakid,novakid,3.0,%
+2026-12-03,Novakid,novakid,5.0,%
 2026-12-03,OleOle!,oleole,1.0,%
 2026-12-03,Olimp Store,olimp-store,2.5,%
 2026-12-03,Orange,orange,5.0,%
@@ -229,10 +227,8 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-03,Ucando,ucando,4.0,%
 2026-12-03,Udemy,udemy,5.0,%
 2026-12-03,Under Armour,under-armour,6.0,%
-2026-12-03,Unisono,unisono,3.0,%
 2026-12-03,uPacjenta,upacjenta,3.36,%
 2026-12-03,Van Graaf,vangraaf,7.0,%
-2026-12-03,Vasco Electronics,vascoelectronics,5.0,%
 2026-12-03,Venezia,venezia,2.5,%
 2026-12-03,Victoria's Secret,victorias-secret,3.0,%
 2026-12-03,VidaXL,vidaxl,2.5,%
@@ -240,11 +236,10 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-03,Vobis,vobis,1.0,%
 2026-12-03,Wolt,wolt,5.0,%
 2026-12-03,Wrangler,wrangler,10.0,%
-2026-12-03,x-kom,x-kom,3.0,%
+2026-12-03,x-kom,x-kom,5.0,%
 2026-12-03,Xiaomi,mi,1.0,%
 2026-12-03,xlmoto,xlmoto,4.0,%
 2026-12-03,Yanosik,yanosik,3.0,%
-2026-12-03,Yope,yope,3.0,%
 2026-12-03,Yves Rocher,yves-rocher,5.0,%
 2026-12-03,Zalando,zalando.pl,5.0,%
 2026-12-03,Zelmer,zelmer,3.3,%
@@ -256,6 +251,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-03,4kidspoint,4kidspoint,3.5,%
 2026-12-03,7way,7way,3.5,%
 2026-12-03,Orange Flex,orangeflex,,no cashback
+2026-12-03,Vasco Electronics,vascoelectronics,5.0,%
 2026-12-03,Your KAYA,yourkaya,,no cashback
 2026-12-03,Airbnb,airbnb,,no cashback
 2026-12-03,Carinii,carinii,,no cashback

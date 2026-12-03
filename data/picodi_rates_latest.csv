@@ -25,7 +25,7 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-12-03,Agoda,agoda,1.8,%,https://www.picodi.com/pl/agoda/offers
 2026-12-03,Airalo,airalo,3.5,up_to_%,https://www.picodi.com/pl/airalo/offers
 2026-12-03,AirHelp,airhelp,4.5,%,https://www.picodi.com/pl/air-help/offers
-2026-12-03,ALAB Laboratoria,alab-laboratoria,20.0,%,https://www.picodi.com/pl/alablaboratoria/offers
+2026-12-03,ALAB Laboratoria,alab-laboratoria,4.8,%,https://www.picodi.com/pl/alablaboratoria/offers
 2026-12-03,Alibaba,alibaba.com,2.9,up_to_%,https://www.picodi.com/pl/alibaba/offers
 2026-12-03,Alpine Pro,alpinepro,2.4,%,https://www.picodi.com/pl/alpinepro/offers
 2026-12-03,Amazon,amazon,3.0,up_to_%,https://www.picodi.com/pl/amazon-com/offers
@@ -42,20 +42,18 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-12-03,Born2Be,born2be,1.8,%,https://www.picodi.com/pl/born2be/offers
 2026-12-03,Brainmarket,brainmarket,,not_found,
 2026-12-03,Brasty,brasty,1.8,up_to_%,https://www.picodi.com/pl/brasty/offers
-2026-12-03,Bricoman,bricoman,,not_found,
 2026-12-03,Bricomarche,bricomarche,2.5,%,https://www.picodi.com/pl/bricomarche/offers
-2026-12-03,Brooks,brooks,,not_found,
-2026-12-03,Byrokko,byrokko,,not_found,
-2026-12-03,Canal Plus,canalplus,,not_found,
-2026-12-03,Carrefour,carrefour,,not_found,
-2026-12-03,Castorama,castorama,,not_found,
-2026-12-03,Ceneo,ceneo,,not_found,
-2026-12-03,Cobi,cobi,,not_found,
-2026-12-03,Cocolita,cocolita,,not_found,
-2026-12-03,Colorland,colorland,,not_found,
-2026-12-03,Converse,converse,,not_found,
-2026-12-03,Crocs,crocs,,not_found,
-2026-12-03,Cropp,cropp,,not_found,
+2026-12-03,Byrokko,byrokko,2.4,up_to_%,https://www.picodi.com/pl/byrokko/offers
+2026-12-03,Canal Plus,canalplus,,zł,https://www.picodi.com/pl/nc/offers
+2026-12-03,Carrefour,carrefour,0.9,%,https://www.picodi.com/pl/carrefour/offers
+2026-12-03,Castorama,castorama,2.6,%,https://www.picodi.com/pl/castorama/offers
+2026-12-03,Ceneo,ceneo,0.0,up_to_%,https://www.picodi.com/pl/ceneo/offers
+2026-12-03,Cobi,cobi,1.1,%,https://www.picodi.com/pl/cobi/offers
+2026-12-03,Cocolita,cocolita,3.7,%,https://www.picodi.com/pl/cocolita-pl/offers
+2026-12-03,Colorland,colorland,1.1,%,https://www.picodi.com/pl/colorland/offers
+2026-12-03,Converse,converse,3.6,up_to_%,https://www.picodi.com/pl/converse/offers
+2026-12-03,Crocs,crocs,1.2,%,https://www.picodi.com/pl/crocs/offers
+2026-12-03,Cropp,cropp,10.0,%,https://www.picodi.com/pl/cropp/offers
 2026-12-03,Cyfrowe.pl,cyfrowe.pl,,not_found,
 2026-12-03,DeLonghi,delonghi,,not_found,
 2026-12-03,Dermacol,dermacol,,not_found,
@@ -229,10 +227,8 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-12-03,Ucando,ucando,,not_found,
 2026-12-03,Udemy,udemy,,not_found,
 2026-12-03,Under Armour,under-armour,,not_found,
-2026-12-03,Unisono,unisono,,not_found,
 2026-12-03,uPacjenta,upacjenta,,not_found,
 2026-12-03,Van Graaf,vangraaf,,not_found,
-2026-12-03,Vasco Electronics,vascoelectronics,,not_found,
 2026-12-03,Venezia,venezia,,not_found,
 2026-12-03,Victoria's Secret,victorias-secret,,not_found,
 2026-12-03,VidaXL,vidaxl,,not_found,
@@ -244,7 +240,6 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-12-03,Xiaomi,mi,,not_found,
 2026-12-03,xlmoto,xlmoto,,not_found,
 2026-12-03,Yanosik,yanosik,,not_found,
-2026-12-03,Yope,yope,,not_found,
 2026-12-03,Yves Rocher,yves-rocher,,not_found,
 2026-12-03,Zalando,zalando.pl,,not_found,
 2026-12-03,Zelmer,zelmer,,not_found,
@@ -256,6 +251,7 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-12-03,4kidspoint,4kidspoint,,not_found,
 2026-12-03,7way,7way,,not_found,
 2026-12-03,Orange Flex,orangeflex,,not_found,
+2026-12-03,Vasco Electronics,vascoelectronics,,not_found,
 2026-12-03,Your KAYA,yourkaya,,not_found,
 2026-12-03,Airbnb,airbnb,,not_found,
 2026-12-03,Carinii,carinii,,not_found,
