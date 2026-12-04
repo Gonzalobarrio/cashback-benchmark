@@ -10,7 +10,7 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-12-04,SHEIN,shein,10.2,up_to_%,https://www.picodi.com/pl/shein/offers
 2026-12-04,RTV Euro AGD,rtveuro,1.8,up_to_%,https://www.picodi.com/pl/rtveuroagd/offers
 2026-12-04,Lidl,lidl,1.8,up_to_%,https://www.picodi.com/pl/lidl/offers
-2026-12-04,Leroy Merlin,leroymerlin,4.1,up_to_%,https://www.picodi.com/pl/leroy-merlin/offers
+2026-12-04,Leroy Merlin,leroymerlin,1.9,up_to_%,https://www.picodi.com/pl/leroy-merlin/offers
 2026-12-04,CCC,ccc,2.7,up_to_%,https://www.picodi.com/pl/ccc/offers
 2026-12-04,Hebe,hebe,1.8,up_to_%,https://www.picodi.com/pl/hebe/offers
 2026-12-04,OBI,obi,1.5,up_to_%,https://www.picodi.com/pl/obi/offers
@@ -49,13 +49,13 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-12-04,Castorama,castorama,2.6,up_to_%,https://www.picodi.com/pl/castorama/offers
 2026-12-04,Ceneo,ceneo,0.0,up_to_%,https://www.picodi.com/pl/ceneo/offers
 2026-12-04,Cobi,cobi,1.1,up_to_%,https://www.picodi.com/pl/cobi/offers
-2026-12-04,Cocolita,cocolita,3.7,up_to_%,https://www.picodi.com/pl/cocolita-pl/offers
-2026-12-04,Colorland,colorland,1.1,up_to_%,https://www.picodi.com/pl/colorland/offers
-2026-12-04,Converse,converse,3.6,up_to_%,https://www.picodi.com/pl/converse/offers
-2026-12-04,Crocs,crocs,1.2,up_to_%,https://www.picodi.com/pl/crocs/offers
-2026-12-04,Cropp,cropp,10.0,up_to_%,https://www.picodi.com/pl/cropp/offers
-2026-12-04,Cyfrowe.pl,cyfrowe.pl,2.1,up_to_%,https://www.picodi.com/pl/cyfrowe-pl/offers
-2026-12-04,DeLonghi,delonghi,1.8,up_to_%,https://www.picodi.com/pl/delonghi/offers
+2026-12-04,Cocolita,cocolita,,not_found,
+2026-12-04,Colorland,colorland,,not_found,
+2026-12-04,Converse,converse,,not_found,
+2026-12-04,Crocs,crocs,,not_found,
+2026-12-04,Cropp,cropp,,not_found,
+2026-12-04,Cyfrowe.pl,cyfrowe.pl,,not_found,
+2026-12-04,DeLonghi,delonghi,,not_found,
 2026-12-04,Dermacol,dermacol,,not_found,
 2026-12-04,Desigual,desigual,,not_found,
 2026-12-04,DHgate,dhgate,,not_found,
