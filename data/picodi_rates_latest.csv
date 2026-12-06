@@ -46,16 +46,16 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-12-06,Byrokko,byrokko,2.4,up_to_%,https://www.picodi.com/pl/byrokko/offers
 2026-12-06,Canal Plus,canalplus,,zł,https://www.picodi.com/pl/nc/offers
 2026-12-06,Carrefour,carrefour,0.9,%,https://www.picodi.com/pl/carrefour/offers
-2026-12-06,Castorama,castorama,,not_found,
-2026-12-06,Ceneo,ceneo,,not_found,
-2026-12-06,Cobi,cobi,,not_found,
-2026-12-06,Cocolita,cocolita,,not_found,
-2026-12-06,Colorland,colorland,,not_found,
-2026-12-06,Converse,converse,,not_found,
-2026-12-06,Crocs,crocs,,not_found,
-2026-12-06,Cropp,cropp,,not_found,
-2026-12-06,Cyfrowe.pl,cyfrowe.pl,,not_found,
-2026-12-06,DeLonghi,delonghi,,not_found,
+2026-12-06,Castorama,castorama,2.6,%,https://www.picodi.com/pl/castorama/offers
+2026-12-06,Ceneo,ceneo,0.0,up_to_%,https://www.picodi.com/pl/ceneo/offers
+2026-12-06,Cobi,cobi,1.1,%,https://www.picodi.com/pl/cobi/offers
+2026-12-06,Cocolita,cocolita,3.7,%,https://www.picodi.com/pl/cocolita-pl/offers
+2026-12-06,Colorland,colorland,1.1,%,https://www.picodi.com/pl/colorland/offers
+2026-12-06,Converse,converse,3.6,up_to_%,https://www.picodi.com/pl/converse/offers
+2026-12-06,Crocs,crocs,1.2,%,https://www.picodi.com/pl/crocs/offers
+2026-12-06,Cropp,cropp,10.0,%,https://www.picodi.com/pl/cropp/offers
+2026-12-06,Cyfrowe.pl,cyfrowe.pl,2.1,up_to_%,https://www.picodi.com/pl/cyfrowe-pl/offers
+2026-12-06,DeLonghi,delonghi,1.8,%,https://www.picodi.com/pl/delonghi/offers
 2026-12-06,Dermacol,dermacol,,not_found,
 2026-12-06,Desigual,desigual,,not_found,
 2026-12-06,DHgate,dhgate,,not_found,
