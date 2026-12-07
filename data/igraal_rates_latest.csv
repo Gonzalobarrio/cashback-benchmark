@@ -28,12 +28,12 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-07,ALAB Laboratoria,alab-laboratoria,6.0,%
 2026-12-07,Alibaba,alibaba.com,4.0,%
 2026-12-07,Alpine Pro,alpinepro,4.8,%
-2026-12-07,Amazon,amazon,10.0,%
+2026-12-07,Amazon,amazon,4.0,%
 2026-12-07,Audioteka,audioteka,2.5,%
 2026-12-07,AUTODOC,autodoc,7.0,%
 2026-12-07,AXA Partners,axa-partners,15.0,%
 2026-12-07,Banggood,banggood,6.5,%
-2026-12-07,Bank Pekao,bank-pekao,10.0,%
+2026-12-07,Bank Pekao,bank-pekao,4.0,%
 2026-12-07,Baseus,baseus,4.0,%
 2026-12-07,BasicLab,basiclab,2.0,%
 2026-12-07,BIG STAR,bigstar,4.0,%
@@ -133,7 +133,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-07,LEGO,lego,6.0,%
 2026-12-07,Leo Express,leoexpress,4.0,%
 2026-12-07,Levi's,levis,5.0,%
-2026-12-07,LG,lg,1.75,%
+2026-12-07,LG,lg,3.0,%
 2026-12-07,Loaded,cdkeys,5.0,%
 2026-12-07,Lokalny Rolnik,lokalnyrolnik,4.5,%
 2026-12-07,Lookfantastic,lookfantastic,5.0,%
@@ -164,7 +164,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-07,NordVPN,nordvpn,25.0,%
 2026-12-07,Norton,norton,10.0,%
 2026-12-07,Notino,notino,3.5,%
-2026-12-07,Novakid,novakid,10.0,%
+2026-12-07,Novakid,novakid,4.0,%
 2026-12-07,OleOle!,oleole,1.0,%
 2026-12-07,Olimp Store,olimp-store,2.5,%
 2026-12-07,Orange,orange,4.0,%
@@ -179,7 +179,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-07,Philips Hue,philips-hue,7.0,%
 2026-12-07,Pitbull,pitbull,5.0,%
 2026-12-07,Play,play,4.0,%
-2026-12-07,Pleso,plesotherapy,10.0,%
+2026-12-07,Pleso,plesotherapy,4.0,%
 2026-12-07,Preply,preply,4.0,%
 2026-12-07,Primodo,primodo,5.0,%
 2026-12-07,PRM,prm,6.0,%
@@ -202,7 +202,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-07,SharkNinja,ninja,8.0,%
 2026-12-07,Sinsay,sinsay,8.0,%
 2026-12-07,Skechers,skechers,8.5,%
-2026-12-07,SkyShowtime,skyshowtime,10.0,%
+2026-12-07,SkyShowtime,skyshowtime,4.0,%
 2026-12-07,Smyk,smyk,1.26,%
 2026-12-07,Sony.pl,sony,6.0,%
 2026-12-07,SportStyleStory,sportstylestory,6.0,%
@@ -216,7 +216,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-07,Tanie-opony.pl,tanie-opony.pl,1.8,%
 2026-12-07,Tefal,tefal,5.0,%
 2026-12-07,Tescoma,tescoma,3.5,%
-2026-12-07,Teufel,teufel,10.0,%
+2026-12-07,Teufel,teufel,4.0,%
 2026-12-07,Top Secret,topsecret,4.2,%
 2026-12-07,Trip.com,trip-com,3.85,%
 2026-12-07,Triverna,triverna,2.0,%
