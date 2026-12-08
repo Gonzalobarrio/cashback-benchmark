@@ -53,8 +53,8 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-12-08,Colorland,colorland,1.1,%,https://www.picodi.com/pl/colorland/offers
 2026-12-08,Converse,converse,3.6,up_to_%,https://www.picodi.com/pl/converse/offers
 2026-12-08,Crocs,crocs,1.2,%,https://www.picodi.com/pl/crocs/offers
-2026-12-08,Cropp,cropp,10.0,%,https://www.picodi.com/pl/cropp/offers
-2026-12-08,Cyfrowe.pl,cyfrowe.pl,2.1,up_to_%,https://www.picodi.com/pl/cyfrowe-pl/offers
+2026-12-08,Cropp,cropp,,not_found,
+2026-12-08,Cyfrowe.pl,cyfrowe.pl,,not_found,
 2026-12-08,DeLonghi,delonghi,,not_found,
 2026-12-08,Dermacol,dermacol,,not_found,
 2026-12-08,Desigual,desigual,,not_found,
