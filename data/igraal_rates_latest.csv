@@ -33,7 +33,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-08,AUTODOC,autodoc,7.0,%
 2026-12-08,AXA Partners,axa-partners,15.0,%
 2026-12-08,Banggood,banggood,6.5,%
-2026-12-08,Bank Pekao,bank-pekao,4.0,%
+2026-12-08,Bank Pekao,bank-pekao,24.0,%
 2026-12-08,Baseus,baseus,4.0,%
 2026-12-08,BasicLab,basiclab,2.0,%
 2026-12-08,BIG STAR,bigstar,24.0,%
@@ -150,7 +150,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-08,Michael Kors,michaelkors,3.0,%
 2026-12-08,Modivo,modivo.pl,3.0,%
 2026-12-08,ModnaKiecka.pl,modnakiecka.pl,4.0,%
-2026-12-08,Morele.net,morele,4.0,%
+2026-12-08,Morele.net,morele,24.0,%
 2026-12-08,Mountain Warehouse,mountainwarehouse,3.0,%
 2026-12-08,Mova,mova,4.2,%
 2026-12-08,MyHeritage DNA,myheritagedna,4.0,%
@@ -161,9 +161,9 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-08,New Balance,nbsklep,2.0,%
 2026-12-08,Nike,nike,24.0,%
 2026-12-08,NordVPN,nordvpn,25.0,%
-2026-12-08,Norton,norton,4.0,%
+2026-12-08,Norton,norton,24.0,%
 2026-12-08,Notino,notino,3.5,%
-2026-12-08,Novakid,novakid,4.0,%
+2026-12-08,Novakid,novakid,24.0,%
 2026-12-08,OleOle!,oleole,1.0,%
 2026-12-08,Olimp Store,olimp-store,2.5,%
 2026-12-08,Orange,orange,24.0,%
