@@ -66,7 +66,6 @@ date,retailer,igraal_slug,alerabat_rate,alerabat_rate_type,alerabat_url
 2026-12-08,Dstreet,dstreet,4.5,up_to_%,https://alerabat.com/kody-promocyjne/dstreet-pl
 2026-12-08,Dyson,dyson,2.4,up_to_%,https://alerabat.com/kody-promocyjne/dyson
 2026-12-08,E-Kwiaty,e-kwiaty,3.1,up_to_%,https://alerabat.com/kody-promocyjne/e-kwiaty
-2026-12-08,e-torty,e-torty,,no cashback,https://alerabat.com/kody-promocyjne/e-torty-pl
 2026-12-08,eBilet,ebilet,0.4,up_to_%,https://alerabat.com/kody-promocyjne/ebilet
 2026-12-08,Egmont,egmont,3.0,up_to_%,https://alerabat.com/kody-promocyjne/egmont-pl
 2026-12-08,Electrolux,electrolux,2.0,up_to_%,https://alerabat.com/kody-promocyjne/electrolux
@@ -189,7 +188,6 @@ date,retailer,igraal_slug,alerabat_rate,alerabat_rate_type,alerabat_url
 2026-12-08,PWN,pwn,,not_found,
 2026-12-08,Pyszne.pl,pyszne,1.5,up_to_%,https://alerabat.com/kod-promocyjny/pyszne-pl
 2026-12-08,Radisson Hotels,radissonhotels,4.0,up_to_%,https://alerabat.com/kody-promocyjne/radisson-hotels
-2026-12-08,Recman,recman,,not_found,
 2026-12-08,Regatta,regatta,2.5,up_to_%,https://alerabat.com/kody-promocyjne/regatta
 2026-12-08,Renee,renee,3.0,up_to_%,https://alerabat.com/kody-promocyjne/renee-pl
 2026-12-08,Reporter Young,reporteryoung,1.75,up_to_%,https://alerabat.com/kody-promocyjne/reporter-young
@@ -202,7 +200,7 @@ date,retailer,igraal_slug,alerabat_rate,alerabat_rate_type,alerabat_url
 2026-12-08,SharkNinja,ninja,2.5,up_to_%,https://alerabat.com/kody-promocyjne/sharkninja
 2026-12-08,Sinsay,sinsay,5.0,up_to_%,https://alerabat.com/kod-promocyjny/sinsay
 2026-12-08,Skechers,skechers,4.25,up_to_%,https://alerabat.com/kody-promocyjne/skechers
-2026-12-08,SkyShowtime,skyshowtime,12.0,up_to_%,https://alerabat.com/kody-promocyjne/skyshowtime
+2026-12-08,SkyShowtime,skyshowtime,,no cashback,https://alerabat.com/kody-promocyjne/skyshowtime
 2026-12-08,Smyk,smyk,1.5,up_to_%,https://alerabat.com/kod-promocyjny/smyk-com
 2026-12-08,Sony.pl,sony,1.5,up_to_%,https://alerabat.com/kod-promocyjny/sony-pl
 2026-12-08,SportStyleStory,sportstylestory,3.0,up_to_%,https://alerabat.com/kody-promocyjne/sportstylestory

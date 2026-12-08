@@ -38,7 +38,7 @@ date,retailer,igraal_slug,goodie_rate,goodie_rate_type,goodie_url
 2026-12-08,BasicLab,basiclab,1.5,%,https://goodie.pl/marka/basiclab
 2026-12-08,BIG STAR,bigstar,3.25,%,https://goodie.pl/marka/big-star
 2026-12-08,Bimba Y Lola,bimbaylola,4.0,%,https://goodie.pl/marka/bimba-y-lola
-2026-12-08,Bonprix,bonprix,3.0,%,https://goodie.pl/marka/bonprix
+2026-12-08,Bonprix,bonprix,3.0,up_to_%,https://goodie.pl/marka/bonprix
 2026-12-08,Born2Be,born2be,3.0,%,https://goodie.pl/marka/born2be
 2026-12-08,Brainmarket,brainmarket,,not_found,
 2026-12-08,Brasty,brasty,,no cashback,https://goodie.pl/marka/brasty
@@ -66,7 +66,6 @@ date,retailer,igraal_slug,goodie_rate,goodie_rate_type,goodie_url
 2026-12-08,Dstreet,dstreet,4.5,%,https://goodie.pl/marka/dstreet
 2026-12-08,Dyson,dyson,2.0,%,https://goodie.pl/marka/dyson
 2026-12-08,E-Kwiaty,e-kwiaty,3.1,%,https://goodie.pl/marka/e-kwiaty-pl
-2026-12-08,e-torty,e-torty,7.5,%,https://goodie.pl/marka/e-torty-pl
 2026-12-08,eBilet,ebilet,0.4,up_to_%,https://goodie.pl/marka/ebilet
 2026-12-08,Egmont,egmont,3.0,%,https://goodie.pl/marka/egmont-pl
 2026-12-08,Electrolux,electrolux,2.0,%,https://goodie.pl/marka/electrolux
@@ -91,10 +90,10 @@ date,retailer,igraal_slug,goodie_rate,goodie_rate_type,goodie_url
 2026-12-08,Footdistrict,footdistrict,,not_found,
 2026-12-08,Footshop,footshop,2.5,up_to_%,https://goodie.pl/marka/footshop-pl
 2026-12-08,Foreo,foreo,3.75,%,https://goodie.pl/marka/foreo
-2026-12-08,FotoForma,fotoforma,,not_found,
-2026-12-08,G2A,g2a,,not_found,
-2026-12-08,Gameseal,gameseal,,not_found,
-2026-12-08,Gamivo,gamivo,,not_found,
+2026-12-08,FotoForma,fotoforma,1.5,%,https://goodie.pl/marka/fotoforma
+2026-12-08,G2A,g2a,1.35,%,https://goodie.pl/marka/g2a-com
+2026-12-08,Gameseal,gameseal,1.5,%,https://goodie.pl/marka/gameseal
+2026-12-08,Gamivo,gamivo,2.5,%,https://goodie.pl/marka/gamivo
 2026-12-08,GetYourGuide,getyourguide,1.15,%,https://goodie.pl/marka/getyourguide-pl
 2026-12-08,Giacomo Conti,giacomo,5.0,%,https://goodie.pl/marka/giacomo-conti
 2026-12-08,GOG,gog,3.0,%,https://goodie.pl/marka/gog-com
@@ -187,9 +186,8 @@ date,retailer,igraal_slug,goodie_rate,goodie_rate_type,goodie_url
 2026-12-08,Przyjaciele Kawy,przyjacielekawy,3.7,up_to_%,https://goodie.pl/marka/przyjacielekawy-pl
 2026-12-08,Puma,puma,2.0,up_to_%,https://goodie.pl/marka/puma
 2026-12-08,PWN,pwn,,not_found,
-2026-12-08,Pyszne.pl,pyszne,1.5,%,https://goodie.pl/marka/pyszne-pl
+2026-12-08,Pyszne.pl,pyszne,1.5,up_to_%,https://goodie.pl/marka/pyszne-pl
 2026-12-08,Radisson Hotels,radissonhotels,2.0,%,https://goodie.pl/marka/radisson-hotels
-2026-12-08,Recman,recman,,no cashback,https://goodie.pl/marka/recman
 2026-12-08,Regatta,regatta,2.5,%,https://goodie.pl/marka/regatta
 2026-12-08,Renee,renee,5.0,%,https://goodie.pl/marka/renee-pl
 2026-12-08,Reporter Young,reporteryoung,,not_found,
@@ -200,7 +198,7 @@ date,retailer,igraal_slug,goodie_rate,goodie_rate_type,goodie_url
 2026-12-08,SeePlaces,seeplaces,2.25,%,https://goodie.pl/marka/seeplaces
 2026-12-08,Sferis,sferis,7.5,up_to_%,https://goodie.pl/marka/sferis
 2026-12-08,SharkNinja,ninja,,no cashback,https://goodie.pl/marka/sharkninja
-2026-12-08,Sinsay,sinsay,5.0,%,https://goodie.pl/marka/sinsay
+2026-12-08,Sinsay,sinsay,5.0,up_to_%,https://goodie.pl/marka/sinsay
 2026-12-08,Skechers,skechers,4.25,up_to_%,https://goodie.pl/marka/skechers
 2026-12-08,SkyShowtime,skyshowtime,,no cashback,https://goodie.pl/marka/sky-showtime
 2026-12-08,Smyk,smyk,1.5,up_to_%,https://goodie.pl/marka/smyk
