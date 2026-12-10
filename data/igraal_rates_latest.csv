@@ -181,7 +181,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-10,Pleso,plesotherapy,2.0,%
 2026-12-10,Preply,preply,2.0,%
 2026-12-10,Primodo,primodo,5.0,%
-2026-12-10,PRM,prm,2.0,%
+2026-12-10,PRM,prm,6.0,%
 2026-12-10,Proton VPN,protonvpn,70.0,%
 2026-12-10,Przyjaciele Kawy,przyjacielekawy,4.0,%
 2026-12-10,Puma,puma,3.0,%
@@ -247,7 +247,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-10,4kidspoint,4kidspoint,3.5,%
 2026-12-10,7way,7way,3.5,%
 2026-12-10,Orange Flex,orangeflex,,no cashback
-2026-12-10,Vasco Electronics,vascoelectronics,2.0,%
+2026-12-10,Vasco Electronics,vascoelectronics,,no cashback
 2026-12-10,Your KAYA,yourkaya,,no cashback
 2026-12-10,Airbnb,airbnb,,no cashback
 2026-12-10,Carinii,carinii,,no cashback
