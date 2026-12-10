@@ -49,16 +49,16 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-12-10,Castorama,castorama,2.6,%,https://www.picodi.com/pl/castorama/offers
 2026-12-10,Ceneo,ceneo,0.0,up_to_%,https://www.picodi.com/pl/ceneo/offers
 2026-12-10,Cobi,cobi,1.1,%,https://www.picodi.com/pl/cobi/offers
-2026-12-10,Cocolita,cocolita,,not_found,
-2026-12-10,Colorland,colorland,,not_found,
-2026-12-10,Converse,converse,,not_found,
-2026-12-10,Crocs,crocs,,not_found,
-2026-12-10,Cropp,cropp,,not_found,
-2026-12-10,Cyfrowe.pl,cyfrowe.pl,,not_found,
-2026-12-10,DeLonghi,delonghi,,not_found,
+2026-12-10,Cocolita,cocolita,3.7,%,https://www.picodi.com/pl/cocolita-pl/offers
+2026-12-10,Colorland,colorland,1.1,%,https://www.picodi.com/pl/colorland/offers
+2026-12-10,Converse,converse,3.6,up_to_%,https://www.picodi.com/pl/converse/offers
+2026-12-10,Crocs,crocs,1.2,%,https://www.picodi.com/pl/crocs/offers
+2026-12-10,Cropp,cropp,10.0,%,https://www.picodi.com/pl/cropp/offers
+2026-12-10,Cyfrowe.pl,cyfrowe.pl,2.1,up_to_%,https://www.picodi.com/pl/cyfrowe-pl/offers
+2026-12-10,DeLonghi,delonghi,1.8,%,https://www.picodi.com/pl/delonghi/offers
 2026-12-10,Dermacol,dermacol,,not_found,
-2026-12-10,Desigual,desigual,,not_found,
-2026-12-10,DHgate,dhgate,,not_found,
+2026-12-10,Desigual,desigual,2.3,%,https://www.picodi.com/pl/desigual/offers
+2026-12-10,DHgate,dhgate,15.3,up_to_%,https://www.picodi.com/pl/dh-gate/offers
 2026-12-10,DHL,dhl,,not_found,
 2026-12-10,Diablo Chairs,diablochairs,,not_found,
 2026-12-10,Disney+,disneyplus,,not_found,
@@ -224,7 +224,6 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-12-10,Ucando,ucando,,not_found,
 2026-12-10,Udemy,udemy,,not_found,
 2026-12-10,Under Armour,under-armour,,not_found,
-2026-12-10,uPacjenta,upacjenta,,not_found,
 2026-12-10,Van Graaf,vangraaf,,not_found,
 2026-12-10,Venezia,venezia,,not_found,
 2026-12-10,Victoria's Secret,victorias-secret,,not_found,

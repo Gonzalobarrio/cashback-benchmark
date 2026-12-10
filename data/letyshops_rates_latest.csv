@@ -6,7 +6,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-10,Empik,empik,6.25,%,False,https://letyshops.com/pl/shops/empik-pl
 2026-12-10,Lounge by Zalando,zalando-lounge,6.0,%,False,https://letyshops.com/pl-en/shops/zalando-lounge-pl
 2026-12-10,MediaMarkt,mediamarkt,3.5,%,False,https://letyshops.com/pl/shops/media-markt-pl
-2026-12-10,Temu,temu,10.0,%,False,https://letyshops.com/pl/shops/temu
+2026-12-10,Temu,temu,5.5,%,False,https://letyshops.com/pl/shops/temu
 2026-12-10,SHEIN,shein,5.0,%,False,https://letyshops.com/pl/shops/shein-pl
 2026-12-10,RTV Euro AGD,rtveuro,3.5,%,False,https://letyshops.com/pl/shops/rtv-euro-agd
 2026-12-10,Lidl,lidl,0.75,%,False,https://letyshops.com/pl/shops/lidl-pl
@@ -194,7 +194,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-10,RestaurantWeek,restaurant-week,,not_found,False,
 2026-12-10,Rocketjobs.pl,rocketjobs,,not_found,False,
 2026-12-10,Ryobi,ryobi,6.0,%,False,https://letyshops.com/pl/shops/ryobi-pl
-2026-12-10,Samsung,samsung,3.5,%,False,https://letyshops.com/pl-en/shops/samsung-pl
+2026-12-10,Samsung,samsung,2.5,%,False,https://letyshops.com/pl-en/shops/samsung-pl
 2026-12-10,SeePlaces,seeplaces,2.25,%,False,https://letyshops.com/pl/shops/seeplaces-pl
 2026-12-10,Sferis,sferis,7.5,%,False,https://letyshops.com/pl-en/shops/sferis-pl
 2026-12-10,SharkNinja,ninja,5.0,%,False,https://letyshops.com/pl/shops/ninja-pl
@@ -224,7 +224,6 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-10,Ucando,ucando,2.0,%,False,https://letyshops.com/pl/shops/ucando
 2026-12-10,Udemy,udemy,6.5,%,False,https://letyshops.com/pl/shops/udemy
 2026-12-10,Under Armour,under-armour,2.5,%,False,https://letyshops.com/pl/shops/under-armour-pl
-2026-12-10,uPacjenta,upacjenta,,no cashback,False,
 2026-12-10,Van Graaf,vangraaf,4.5,%,False,https://letyshops.com/pl/shops/van-graaf-pl
 2026-12-10,Venezia,venezia,,not_found,False,
 2026-12-10,Victoria's Secret,victorias-secret,2.0,%,False,https://letyshops.com/pl/shops/victorias-secret-pl

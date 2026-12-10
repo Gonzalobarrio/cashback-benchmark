@@ -19,11 +19,11 @@ date,retailer,igraal_slug,goodie_rate,goodie_rate_type,goodie_url
 2026-12-10,Douglas,douglas,6.0,up_to_%,https://goodie.pl/marka/douglas
 2026-12-10,home&you,home-you,4.75,up_to_%,https://goodie.pl/marka/homeyou
 2026-12-10,Abra,abra,2.1,%,https://goodie.pl/marka/abra
-2026-12-10,Acer,acer,4.0,%,https://goodie.pl/marka/acer
+2026-12-10,Acer,acer,4.0,up_to_%,https://goodie.pl/marka/acer
 2026-12-10,Aclari,aclari,,not_found,
 2026-12-10,Aelia,aelia,3.25,%,https://goodie.pl/marka/aelia
 2026-12-10,Agoda,agoda,,no cashback,https://goodie.pl/marka/agoda
-2026-12-10,Airalo,airalo,5.0,%,https://goodie.pl/marka/airalo
+2026-12-10,Airalo,airalo,,no cashback,https://goodie.pl/marka/airalo
 2026-12-10,AirHelp,airhelp,10.0,up_to_%,https://goodie.pl/marka/airhelp
 2026-12-10,ALAB Laboratoria,alab-laboratoria,3.12,%,https://goodie.pl/marka/alab-laboratoria
 2026-12-10,Alibaba,alibaba.com,2.8,up_to_%,https://goodie.pl/marka/alibaba-pl
@@ -224,7 +224,6 @@ date,retailer,igraal_slug,goodie_rate,goodie_rate_type,goodie_url
 2026-12-10,Ucando,ucando,2.0,%,https://goodie.pl/marka/ucando-pl
 2026-12-10,Udemy,udemy,,no cashback,https://goodie.pl/marka/udemy
 2026-12-10,Under Armour,under-armour,3.0,%,https://goodie.pl/marka/under-armour
-2026-12-10,uPacjenta,upacjenta,2.8,%,https://goodie.pl/marka/upacjenta
 2026-12-10,Van Graaf,vangraaf,,no cashback,https://goodie.pl/marka/van-graaf
 2026-12-10,Venezia,venezia,,no cashback,https://goodie.pl/marka/venezia
 2026-12-10,Victoria's Secret,victorias-secret,,not_found,
