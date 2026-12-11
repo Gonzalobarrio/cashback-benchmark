@@ -59,7 +59,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-11,Dermacol,dermacol,3.0,%
 2026-12-11,Desigual,desigual,7.7,%
 2026-12-11,DHgate,dhgate,2.0,%
-2026-12-11,DHL,dhl,2.0,%
+2026-12-11,DHL,dhl,10.0,%
 2026-12-11,Diablo Chairs,diablochairs,4.0,%
 2026-12-11,Disney+,disneyplus,10.0,%
 2026-12-11,Drogeria.pl,drogeria.pl,3.0,%
@@ -161,7 +161,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-11,New Balance,nbsklep,2.0,%
 2026-12-11,Nike,nike,10.0,%
 2026-12-11,NordVPN,nordvpn,25.0,%
-2026-12-11,Norton,norton,2.0,%
+2026-12-11,Norton,norton,10.0,%
 2026-12-11,Notino,notino,3.5,%
 2026-12-11,Novakid,novakid,10.0,%
 2026-12-11,OleOle!,oleole,1.0,%
@@ -178,7 +178,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-11,Philips Hue,philips-hue,7.0,%
 2026-12-11,Pitbull,pitbull,5.0,%
 2026-12-11,Play,play,10.0,%
-2026-12-11,Pleso,plesotherapy,2.0,%
+2026-12-11,Pleso,plesotherapy,10.0,%
 2026-12-11,Preply,preply,10.0,%
 2026-12-11,Primodo,primodo,5.0,%
 2026-12-11,PRM,prm,6.0,%
