@@ -1,5 +1,5 @@
 date,retailer,slug,igraal_rate,cashback_type
-2026-12-12,AliExpress,aliexpress,35.0,%
+2026-12-12,AliExpress,aliexpress,10.0,%
 2026-12-12,Allegro,allegro,2.0,%
 2026-12-12,Answear,answear,3.0,%
 2026-12-12,Decathlon,decathlon,1.0,%
@@ -28,12 +28,12 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-12,ALAB Laboratoria,alab-laboratoria,6.0,%
 2026-12-12,Alibaba,alibaba.com,4.0,%
 2026-12-12,Alpine Pro,alpinepro,4.8,%
-2026-12-12,Amazon,amazon,4.0,%
+2026-12-12,Amazon,amazon,10.0,%
 2026-12-12,Audioteka,audioteka,2.5,%
 2026-12-12,AUTODOC,autodoc,7.0,%
 2026-12-12,AXA Partners,axa-partners,15.0,%
 2026-12-12,Banggood,banggood,6.5,%
-2026-12-12,Bank Pekao,bank-pekao,4.0,%
+2026-12-12,Bank Pekao,bank-pekao,10.0,%
 2026-12-12,Baseus,baseus,4.0,%
 2026-12-12,BasicLab,basiclab,2.0,%
 2026-12-12,BIG STAR,bigstar,4.0,%
@@ -61,7 +61,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-12,DHgate,dhgate,2.0,%
 2026-12-12,DHL,dhl,4.0,%
 2026-12-12,Diablo Chairs,diablochairs,4.0,%
-2026-12-12,Disney+,disneyplus,4.0,%
+2026-12-12,Disney+,disneyplus,10.0,%
 2026-12-12,Drogeria.pl,drogeria.pl,3.0,%
 2026-12-12,Dstreet,dstreet,9.0,%
 2026-12-12,Dyson,dyson,2.5,%
@@ -77,7 +77,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-12,ESET,eset,8.5,%
 2026-12-12,eSky,esky,2.0,%
 2026-12-12,Estro,estro,7.0,%
-2026-12-12,Eurofirany,eurofirany,4.0,%
+2026-12-12,Eurofirany,eurofirany,10.0,%
 2026-12-12,Euroflorist,euroflorist,10.0,%
 2026-12-12,Eveline,eveline,6.0,%
 2026-12-12,Eventim,eventim,1.0,%
@@ -109,7 +109,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-12,iBOOD,ibood,2.5,%
 2026-12-12,iDream,idream,3.0,%
 2026-12-12,iHerb,iherb,3.0,%
-2026-12-12,IKEA,ikea,4.0,%
+2026-12-12,IKEA,ikea,10.0,%
 2026-12-12,Intymna,intymna,3.0,%
 2026-12-12,iParts,iparts,1.8,%
 2026-12-12,JD Sports,jdsports,2.5,%
@@ -161,15 +161,15 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-12,New Balance,nbsklep,2.0,%
 2026-12-12,Nike,nike,4.0,%
 2026-12-12,NordVPN,nordvpn,25.0,%
-2026-12-12,Norton,norton,4.0,%
+2026-12-12,Norton,norton,10.0,%
 2026-12-12,Notino,notino,3.5,%
-2026-12-12,Novakid,novakid,4.0,%
+2026-12-12,Novakid,novakid,10.0,%
 2026-12-12,OleOle!,oleole,1.0,%
 2026-12-12,Olimp Store,olimp-store,2.5,%
 2026-12-12,Orange,orange,4.0,%
 2026-12-12,Pan Materac,panmaterac,4.0,%
 2026-12-12,Pandora,pandora,4.0,%
-2026-12-12,Parfumdreams,parfumdreams,4.0,%
+2026-12-12,Parfumdreams,parfumdreams,12.0,%
 2026-12-12,Peek & Cloppenburg,peek-and-cloppenburg,2.0,%
 2026-12-12,Perfumeria,perfumeria.pl,3.84,%
 2026-12-12,Perfumy.pl,perfumy,2.84,%
@@ -177,7 +177,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-12,Philips,philips,4.0,%
 2026-12-12,Philips Hue,philips-hue,7.0,%
 2026-12-12,Pitbull,pitbull,5.0,%
-2026-12-12,Play,play,4.0,%
+2026-12-12,Play,play,10.0,%
 2026-12-12,Pleso,plesotherapy,4.0,%
 2026-12-12,Preply,preply,4.0,%
 2026-12-12,Primodo,primodo,5.0,%
