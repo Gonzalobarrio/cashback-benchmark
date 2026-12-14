@@ -127,12 +127,12 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-14,Kubota,kubota,,not_found,False,
 2026-12-14,KurJerzy.pl,kurjerzy.pl,2.8,%,False,https://letyshops.com/pl/shops/kurjerzy-pl
 2026-12-14,Lacoste,lacoste,5.0,%,False,https://letyshops.com/pl/shops/lacoste-pl
-2026-12-14,Lampy.pl,lampy,6.0,%,False,https://letyshops.com/pl/shops/lampy-pl
+2026-12-14,Lampy.pl,lampy,4.0,%,False,https://letyshops.com/pl/shops/lampy-pl
 2026-12-14,Legimi,legimi,7.5,%,False,https://letyshops.com/pl/shops/legimi-pl
 2026-12-14,LEGO,lego,,no cashback,False,
 2026-12-14,Leo Express,leoexpress,,not_found,False,
 2026-12-14,Levi's,levis,,no cashback,False,
-2026-12-14,LG,lg,3.5,%,False,https://letyshops.com/pl/shops/lg-pl
+2026-12-14,LG,lg,1.0,%,False,https://letyshops.com/pl/shops/lg-pl
 2026-12-14,Loaded,cdkeys,2.5,%,False,https://letyshops.com/pl/shops/cdkeys
 2026-12-14,Lokalny Rolnik,lokalnyrolnik,3.2,%,False,https://letyshops.com/pl/shops/lokalny-rolnik-pl
 2026-12-14,Lookfantastic,lookfantastic,5.0,%,False,https://letyshops.com/pl/shops/lookfantastic-pl
@@ -212,7 +212,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-14,Świat supli,swiatsupli,,not_found,False,
 2026-12-14,Tagomago,tagomago,2.5,%,False,https://letyshops.com/pl/shops/tagomago-pl
 2026-12-14,Tanie-opony.pl,tanie-opony.pl,1.25,%,False,https://letyshops.com/pl/shops/tanie-opony-pl
-2026-12-14,Tefal,tefal,4.0,%,False,https://letyshops.com/pl/shops/tefal-pl
+2026-12-14,Tefal,tefal,3.0,%,False,https://letyshops.com/pl/shops/tefal-pl
 2026-12-14,Tescoma,tescoma,,not_found,False,
 2026-12-14,Teufel,teufel,,no cashback,False,
 2026-12-14,Top Secret,topsecret,,no cashback,False,
