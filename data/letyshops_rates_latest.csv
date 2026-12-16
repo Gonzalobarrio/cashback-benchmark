@@ -53,7 +53,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-15,Colorland,colorland,,no cashback,False,
 2026-12-15,Converse,converse,4.8,%,False,https://letyshops.com/pl/shops/converse-pl
 2026-12-15,Crocs,crocs,,no cashback,False,
-2026-12-15,Cropp,cropp,5.0,%,False,https://letyshops.com/pl-en/shops/cropp-pl
+2026-12-15,Cropp,cropp,5.0,%,False,https://letyshops.com/pl/shops/cropp-pl
 2026-12-15,Cyfrowe.pl,cyfrowe.pl,,not_found,False,
 2026-12-15,DeLonghi,delonghi,4.0,%,False,https://letyshops.com/pl/shops/delonghi-pl
 2026-12-15,Dermacol,dermacol,,not_found,False,
@@ -132,7 +132,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-15,LEGO,lego,,no cashback,False,
 2026-12-15,Leo Express,leoexpress,,not_found,False,
 2026-12-15,Levi's,levis,,no cashback,False,
-2026-12-15,LG,lg,1.0,%,False,https://letyshops.com/pl/shops/lg-pl
+2026-12-15,LG,lg,3.5,%,False,https://letyshops.com/pl/shops/lg-pl
 2026-12-15,Loaded,cdkeys,2.5,%,False,https://letyshops.com/pl/shops/cdkeys
 2026-12-15,Lokalny Rolnik,lokalnyrolnik,3.2,%,False,https://letyshops.com/pl/shops/lokalny-rolnik-pl
 2026-12-15,Lookfantastic,lookfantastic,5.0,%,False,https://letyshops.com/pl/shops/lookfantastic-pl
@@ -201,7 +201,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-15,Sinsay,sinsay,5.0,%,False,https://letyshops.com/pl-en/shops/sinsay-pl
 2026-12-15,Skechers,skechers,,not_found,False,
 2026-12-15,SkyShowtime,skyshowtime,,no cashback,False,
-2026-12-15,Smyk,smyk,,no cashback,False,
+2026-12-15,Smyk,smyk,1.5,%,False,https://letyshops.com/pl-en/shops/smyk
 2026-12-15,Sony.pl,sony,3.0,%,False,https://letyshops.com/pl/shops/sony-pl
 2026-12-15,SportStyleStory,sportstylestory,5.0,%,False,https://letyshops.com/pl/shops/sportstylestory-pl
 2026-12-15,Stradivarius,stradivarius,3.0,%,False,https://letyshops.com/pl/shops/stradivarius-pl

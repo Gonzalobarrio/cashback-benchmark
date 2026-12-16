@@ -44,7 +44,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-15,Brasty,brasty,2.0,%
 2026-12-15,Bricomarche,bricomarche,3.5,%
 2026-12-15,Byrokko,byrokko,8.0,%
-2026-12-15,Canal Plus,canalplus,10.0,%
+2026-12-15,Canal Plus,canalplus,6.0,%
 2026-12-15,Carrefour,carrefour,2.0,%
 2026-12-15,Castorama,castorama,2.5,%
 2026-12-15,Ceneo,ceneo,0.5,%
@@ -152,7 +152,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-15,ModnaKiecka.pl,modnakiecka.pl,4.0,%
 2026-12-15,Morele.net,morele,6.0,%
 2026-12-15,Mountain Warehouse,mountainwarehouse,3.0,%
-2026-12-15,Mova,mova,4.2,%
+2026-12-15,Mova,mova,6.0,%
 2026-12-15,MyHeritage DNA,myheritagedna,4.0,%
 2026-12-15,MyProtein,myprotein,10.0,%
 2026-12-15,NAOKO,naoko,5.0,%
@@ -208,7 +208,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-15,Streetstyle24,streetstyle24,4.5,%
 2026-12-15,Stylevana,stylevana,3.0,%
 2026-12-15,Sun & Snow,sun-and-snow,4.5,%
-2026-12-15,Surfshark,surfshark,10.0,%
+2026-12-15,Surfshark,surfshark,6.0,%
 2026-12-15,Świat supli,swiatsupli,2.5,%
 2026-12-15,Tagomago,tagomago,3.0,%
 2026-12-15,Tanie-opony.pl,tanie-opony.pl,1.8,%
