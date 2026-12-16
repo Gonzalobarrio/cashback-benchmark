@@ -12,6 +12,7 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-12-16,Lidl,lidl,0.9,up_to_%,https://www.picodi.com/pl/lidl/offers
 2026-12-16,Leroy Merlin,leroymerlin,1.9,up_to_%,https://www.picodi.com/pl/leroy-merlin/offers
 2026-12-16,CCC,ccc,2.7,up_to_%,https://www.picodi.com/pl/ccc/offers
+2026-12-16,Smyk,smyk,1.6,up_to_%,https://www.picodi.com/pl/smyk/offers
 2026-12-16,Hebe,hebe,1.8,up_to_%,https://www.picodi.com/pl/hebe/offers
 2026-12-16,OBI,obi,1.5,up_to_%,https://www.picodi.com/pl/obi/offers
 2026-12-16,Adidas,adidas,3.2,up_to_%,https://www.picodi.com/pl/adidas-pl/offers
@@ -51,11 +52,11 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-12-16,Cobi,cobi,1.1,up_to_%,https://www.picodi.com/pl/cobi/offers
 2026-12-16,Cocolita,cocolita,3.7,up_to_%,https://www.picodi.com/pl/cocolita-pl/offers
 2026-12-16,Colorland,colorland,1.1,up_to_%,https://www.picodi.com/pl/colorland/offers
-2026-12-16,Converse,converse,3.6,up_to_%,https://www.picodi.com/pl/converse/offers
-2026-12-16,Crocs,crocs,1.2,up_to_%,https://www.picodi.com/pl/crocs/offers
-2026-12-16,Cropp,cropp,10.0,up_to_%,https://www.picodi.com/pl/cropp/offers
-2026-12-16,Cyfrowe.pl,cyfrowe.pl,2.1,up_to_%,https://www.picodi.com/pl/cyfrowe-pl/offers
-2026-12-16,DeLonghi,delonghi,1.8,up_to_%,https://www.picodi.com/pl/delonghi/offers
+2026-12-16,Converse,converse,,not_found,
+2026-12-16,Crocs,crocs,,not_found,
+2026-12-16,Cropp,cropp,,not_found,
+2026-12-16,Cyfrowe.pl,cyfrowe.pl,,not_found,
+2026-12-16,DeLonghi,delonghi,,not_found,
 2026-12-16,Dermacol,dermacol,,not_found,
 2026-12-16,Desigual,desigual,,not_found,
 2026-12-16,DHgate,dhgate,,not_found,
@@ -201,7 +202,6 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2026-12-16,Sinsay,sinsay,,not_found,
 2026-12-16,Skechers,skechers,,not_found,
 2026-12-16,SkyShowtime,skyshowtime,,not_found,
-2026-12-16,Smyk,smyk,,not_found,
 2026-12-16,Sony.pl,sony,,not_found,
 2026-12-16,SportStyleStory,sportstylestory,,not_found,
 2026-12-16,Stradivarius,stradivarius,,not_found,

@@ -12,6 +12,7 @@ date,retailer,igraal_slug,goodie_rate,goodie_rate_type,goodie_url
 2026-12-16,Lidl,lidl,0.5,up_to_%,https://goodie.pl/marka/lidl
 2026-12-16,Leroy Merlin,leroymerlin,1.75,%,https://goodie.pl/marka/leroy-merlin
 2026-12-16,CCC,ccc,3.25,up_to_%,https://goodie.pl/marka/ccc
+2026-12-16,Smyk,smyk,1.5,up_to_%,https://goodie.pl/marka/smyk
 2026-12-16,Hebe,hebe,3.0,%,https://goodie.pl/marka/hebe
 2026-12-16,OBI,obi,2.5,%,https://goodie.pl/marka/obi
 2026-12-16,Adidas,adidas,3.0,up_to_%,https://goodie.pl/marka/adidas
@@ -201,7 +202,6 @@ date,retailer,igraal_slug,goodie_rate,goodie_rate_type,goodie_url
 2026-12-16,Sinsay,sinsay,5.0,up_to_%,https://goodie.pl/marka/sinsay
 2026-12-16,Skechers,skechers,4.25,up_to_%,https://goodie.pl/marka/skechers
 2026-12-16,SkyShowtime,skyshowtime,,no cashback,https://goodie.pl/marka/sky-showtime
-2026-12-16,Smyk,smyk,1.5,up_to_%,https://goodie.pl/marka/smyk
 2026-12-16,Sony.pl,sony,4.5,%,https://goodie.pl/marka/sony-pl
 2026-12-16,SportStyleStory,sportstylestory,3.0,up_to_%,https://goodie.pl/marka/sportstylestory-com
 2026-12-16,Stradivarius,stradivarius,2.5,%,https://goodie.pl/marka/stradivarius

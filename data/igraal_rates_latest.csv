@@ -12,6 +12,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-16,Lidl,lidl,1.0,%
 2026-12-16,Leroy Merlin,leroymerlin,2.5,%
 2026-12-16,CCC,ccc,5.0,%
+2026-12-16,Smyk,smyk,1.26,%
 2026-12-16,Hebe,hebe,5.0,%
 2026-12-16,OBI,obi,2.5,%
 2026-12-16,Adidas,adidas,3.0,%
@@ -201,7 +202,6 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-16,Sinsay,sinsay,5.0,%
 2026-12-16,Skechers,skechers,8.5,%
 2026-12-16,SkyShowtime,skyshowtime,4.0,%
-2026-12-16,Smyk,smyk,1.26,%
 2026-12-16,Sony.pl,sony,6.0,%
 2026-12-16,SportStyleStory,sportstylestory,6.0,%
 2026-12-16,Stradivarius,stradivarius,4.0,%
