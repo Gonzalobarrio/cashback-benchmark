@@ -6,7 +6,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-16,Empik,empik,6.25,%,False,https://letyshops.com/pl/shops/empik-pl
 2026-12-16,Lounge by Zalando,zalando-lounge,6.0,%,False,https://letyshops.com/pl-en/shops/zalando-lounge-pl
 2026-12-16,MediaMarkt,mediamarkt,3.5,%,False,https://letyshops.com/pl/shops/media-markt-pl
-2026-12-16,Temu,temu,10.0,%,False,https://letyshops.com/pl/shops/temu
+2026-12-16,Temu,temu,5.5,%,False,https://letyshops.com/pl/shops/temu
 2026-12-16,SHEIN,shein,5.0,%,False,https://letyshops.com/pl/shops/shein-pl
 2026-12-16,RTV Euro AGD,rtveuro,3.5,%,False,https://letyshops.com/pl/shops/rtv-euro-agd
 2026-12-16,Lidl,lidl,0.75,%,False,https://letyshops.com/pl/shops/lidl-pl
@@ -55,7 +55,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-16,Crocs,crocs,,no cashback,False,
 2026-12-16,Cropp,cropp,5.0,%,False,https://letyshops.com/pl/shops/cropp-pl
 2026-12-16,Cyfrowe.pl,cyfrowe.pl,,not_found,False,
-2026-12-16,DeLonghi,delonghi,4.0,%,False,https://letyshops.com/pl/shops/delonghi-pl
+2026-12-16,DeLonghi,delonghi,3.0,%,False,https://letyshops.com/pl/shops/delonghi-pl
 2026-12-16,Dermacol,dermacol,,not_found,False,
 2026-12-16,Desigual,desigual,3.8,%,False,https://letyshops.com/pl/shops/desigual-pl
 2026-12-16,DHgate,dhgate,25.0,%,False,https://letyshops.com/pl/shops/dhgate
@@ -117,7 +117,7 @@ date,retailer,igraal_slug,letyshops_rate,letyshops_rate_type,letyshops_boosted,l
 2026-12-16,Josera,josera,3.75,%,False,https://letyshops.com/pl/shops/josera-pl
 2026-12-16,Justjoinit,justjoinit,,not_found,False,
 2026-12-16,Katalog Marzeń,katalog-marzen,1.35,%,False,https://letyshops.com/pl/shops/katalog-marzen-pl
-2026-12-16,Kenwood,kenwood,4.0,%,False,https://letyshops.com/pl/shops/kenwood-pl
+2026-12-16,Kenwood,kenwood,3.0,%,False,https://letyshops.com/pl/shops/kenwood-pl
 2026-12-16,KFC,kfc,2.75,%,False,https://letyshops.com/pl/shops/kfc-polska
 2026-12-16,Kinguin,kinguin,,not_found,False,
 2026-12-16,Kiwi,kiwi,2.0,%,False,https://letyshops.com/pl/shops/kiwi
