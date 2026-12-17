@@ -29,12 +29,12 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-17,ALAB Laboratoria,alab-laboratoria,6.0,%
 2026-12-17,Alibaba,alibaba.com,4.0,%
 2026-12-17,Alpine Pro,alpinepro,4.8,%
-2026-12-17,Amazon,amazon,4.0,%
+2026-12-17,Amazon,amazon,10.0,%
 2026-12-17,Audioteka,audioteka,2.5,%
 2026-12-17,AUTODOC,autodoc,7.0,%
 2026-12-17,AXA Partners,axa-partners,15.0,%
 2026-12-17,Banggood,banggood,6.5,%
-2026-12-17,Bank Pekao,bank-pekao,4.0,%
+2026-12-17,Bank Pekao,bank-pekao,10.0,%
 2026-12-17,Baseus,baseus,4.0,%
 2026-12-17,BasicLab,basiclab,2.0,%
 2026-12-17,BIG STAR,bigstar,10.0,%
@@ -60,7 +60,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-17,Dermacol,dermacol,3.0,%
 2026-12-17,Desigual,desigual,7.7,%
 2026-12-17,DHgate,dhgate,2.0,%
-2026-12-17,DHL,dhl,4.0,%
+2026-12-17,DHL,dhl,10.0,%
 2026-12-17,Diablo Chairs,diablochairs,4.0,%
 2026-12-17,Disney+,disneyplus,10.0,%
 2026-12-17,Drogeria.pl,drogeria.pl,3.0,%
@@ -83,7 +83,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-17,Eveline,eveline,6.0,%
 2026-12-17,Eventim,eventim,1.0,%
 2026-12-17,eZebra,ezebra,4.0,%
-2026-12-17,Feniko,feniko,4.0,%
+2026-12-17,Feniko,feniko,10.0,%
 2026-12-17,Fera,fera,2.0,%
 2026-12-17,Fielmann,fielmann,6.0,%
 2026-12-17,FlexiSpot,flexispot,4.0,%
@@ -146,12 +146,12 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-17,Max Elektro,maxelektro,2.0,%
 2026-12-17,Maxi Zoo,maxizoo,5.0,%
 2026-12-17,MebleMWM,meblemwm,3.5,%
-2026-12-17,Medicine,wearmedicine,3.0,%
+2026-12-17,Medicine,wearmedicine,6.0,%
 2026-12-17,Merkury Market,merkurymarket,2.0,%
 2026-12-17,Michael Kors,michaelkors,3.0,%
 2026-12-17,Modivo,modivo.pl,3.0,%
 2026-12-17,ModnaKiecka.pl,modnakiecka.pl,4.0,%
-2026-12-17,Morele.net,morele,10.0,%
+2026-12-17,Morele.net,morele,4.0,%
 2026-12-17,Mountain Warehouse,mountainwarehouse,3.0,%
 2026-12-17,Mova,mova,4.0,%
 2026-12-17,MyHeritage DNA,myheritagedna,4.0,%
@@ -162,12 +162,12 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-17,New Balance,nbsklep,2.0,%
 2026-12-17,Nike,nike,10.0,%
 2026-12-17,NordVPN,nordvpn,,%
-2026-12-17,Norton,norton,4.0,%
+2026-12-17,Norton,norton,10.0,%
 2026-12-17,Notino,notino,3.5,%
-2026-12-17,Novakid,novakid,4.0,%
+2026-12-17,Novakid,novakid,10.0,%
 2026-12-17,OleOle!,oleole,1.0,%
 2026-12-17,Olimp Store,olimp-store,2.5,%
-2026-12-17,Orange,orange,4.0,%
+2026-12-17,Orange,orange,10.0,%
 2026-12-17,Pan Materac,panmaterac,4.0,%
 2026-12-17,Pandora,pandora,4.0,%
 2026-12-17,Parfumdreams,parfumdreams,12.0,%
@@ -178,7 +178,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-17,Philips,philips,4.0,%
 2026-12-17,Philips Hue,philips-hue,7.0,%
 2026-12-17,Pitbull,pitbull,5.0,%
-2026-12-17,Play,play,10.0,%
+2026-12-17,Play,play,4.0,%
 2026-12-17,Pleso,plesotherapy,10.0,%
 2026-12-17,Preply,preply,4.0,%
 2026-12-17,Primodo,primodo,5.0,%
@@ -201,10 +201,10 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-17,SharkNinja,ninja,8.0,%
 2026-12-17,Sinsay,sinsay,5.0,%
 2026-12-17,Skechers,skechers,8.5,%
-2026-12-17,SkyShowtime,skyshowtime,4.0,%
+2026-12-17,SkyShowtime,skyshowtime,10.0,%
 2026-12-17,Sony.pl,sony,6.0,%
 2026-12-17,SportStyleStory,sportstylestory,6.0,%
-2026-12-17,Stradivarius,stradivarius,4.0,%
+2026-12-17,Stradivarius,stradivarius,10.0,%
 2026-12-17,Streetstyle24,streetstyle24,4.5,%
 2026-12-17,Stylevana,stylevana,3.0,%
 2026-12-17,Sun & Snow,sun-and-snow,4.5,%
@@ -219,7 +219,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-17,Trip.com,trip-com,3.85,%
 2026-12-17,Triverna,triverna,2.0,%
 2026-12-17,Twojemeble.pl,twojemeble.pl,2.7,%
-2026-12-17,Uber,uber,4.0,%
+2026-12-17,Uber,uber,10.0,%
 2026-12-17,Ubisoft,ubisoft,0.2,%
 2026-12-17,Ucando,ucando,4.0,%
 2026-12-17,Udemy,udemy,5.0,%
@@ -230,14 +230,14 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-17,VidaXL,vidaxl,2.5,%
 2026-12-17,Vision Express,visionexpress,6.3,%
 2026-12-17,Vobis,vobis,1.0,%
-2026-12-17,Wolt,wolt,4.0,%
+2026-12-17,Wolt,wolt,10.0,%
 2026-12-17,Wrangler,wrangler,10.0,%
-2026-12-17,x-kom,x-kom,10.0,%
+2026-12-17,x-kom,x-kom,4.0,%
 2026-12-17,Xiaomi,mi,1.0,%
 2026-12-17,xlmoto,xlmoto,4.0,%
 2026-12-17,Yanosik,yanosik,3.0,%
 2026-12-17,Yves Rocher,yves-rocher,5.0,%
-2026-12-17,Zalando,zalando.pl,4.0,%
+2026-12-17,Zalando,zalando.pl,10.0,%
 2026-12-17,Zelmer,zelmer,3.3,%
 2026-12-17,Znak,znak,3.0,%
 2026-12-17,ZooFaster,krakvet,2.0,%
