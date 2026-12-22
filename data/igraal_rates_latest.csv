@@ -34,7 +34,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-22,AUTODOC,autodoc,7.0,%
 2026-12-22,AXA Partners,axa-partners,15.0,%
 2026-12-22,Banggood,banggood,6.5,%
-2026-12-22,Bank Pekao,bank-pekao,,%
+2026-12-22,Bank Pekao,bank-pekao,7.0,%
 2026-12-22,Baseus,baseus,4.0,%
 2026-12-22,BasicLab,basiclab,2.0,%
 2026-12-22,BIG STAR,bigstar,,%
@@ -45,7 +45,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-22,Brasty,brasty,2.0,%
 2026-12-22,Bricomarche,bricomarche,3.5,%
 2026-12-22,Byrokko,byrokko,8.0,%
-2026-12-22,Canal Plus,canalplus,,%
+2026-12-22,Canal Plus,canalplus,7.0,%
 2026-12-22,Carrefour,carrefour,2.0,%
 2026-12-22,Castorama,castorama,2.5,%
 2026-12-22,Ceneo,ceneo,0.5,%
@@ -78,7 +78,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-22,ESET,eset,8.5,%
 2026-12-22,eSky,esky,2.0,%
 2026-12-22,Estro,estro,7.0,%
-2026-12-22,Eurofirany,eurofirany,7.0,%
+2026-12-22,Eurofirany,eurofirany,,%
 2026-12-22,Euroflorist,euroflorist,10.0,%
 2026-12-22,Eveline,eveline,6.0,%
 2026-12-22,Eventim,eventim,1.0,%
@@ -160,14 +160,14 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-22,NEONAIL,neonail,7.0,%
 2026-12-22,Neonet,neonet,0.75,%
 2026-12-22,New Balance,nbsklep,2.0,%
-2026-12-22,Nike,nike,7.0,%
+2026-12-22,Nike,nike,,%
 2026-12-22,NordVPN,nordvpn,,%
-2026-12-22,Norton,norton,7.0,%
+2026-12-22,Norton,norton,,%
 2026-12-22,Notino,notino,3.5,%
 2026-12-22,Novakid,novakid,7.0,%
 2026-12-22,OleOle!,oleole,1.0,%
 2026-12-22,Olimp Store,olimp-store,2.5,%
-2026-12-22,Orange,orange,7.0,%
+2026-12-22,Orange,orange,,%
 2026-12-22,Pan Materac,panmaterac,4.0,%
 2026-12-22,Pandora,pandora,4.0,%
 2026-12-22,Parfumdreams,parfumdreams,12.0,%
@@ -201,10 +201,10 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-22,SharkNinja,ninja,8.0,%
 2026-12-22,Sinsay,sinsay,5.0,%
 2026-12-22,Skechers,skechers,8.5,%
-2026-12-22,SkyShowtime,skyshowtime,7.0,%
+2026-12-22,SkyShowtime,skyshowtime,,%
 2026-12-22,Sony.pl,sony,6.0,%
 2026-12-22,SportStyleStory,sportstylestory,6.0,%
-2026-12-22,Stradivarius,stradivarius,,%
+2026-12-22,Stradivarius,stradivarius,7.0,%
 2026-12-22,Streetstyle24,streetstyle24,4.5,%
 2026-12-22,Stylevana,stylevana,3.0,%
 2026-12-22,Sun & Snow,sun-and-snow,4.5,%
@@ -219,7 +219,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-22,Trip.com,trip-com,3.85,%
 2026-12-22,Triverna,triverna,2.0,%
 2026-12-22,Twojemeble.pl,twojemeble.pl,2.7,%
-2026-12-22,Uber,uber,7.0,%
+2026-12-22,Uber,uber,,%
 2026-12-22,Ubisoft,ubisoft,0.2,%
 2026-12-22,Ucando,ucando,4.0,%
 2026-12-22,Udemy,udemy,5.0,%
@@ -230,7 +230,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2026-12-22,VidaXL,vidaxl,2.5,%
 2026-12-22,Vision Express,visionexpress,6.3,%
 2026-12-22,Vobis,vobis,1.0,%
-2026-12-22,Wolt,wolt,,%
+2026-12-22,Wolt,wolt,7.0,%
 2026-12-22,Wrangler,wrangler,10.0,%
 2026-12-22,x-kom,x-kom,,%
 2026-12-22,Xiaomi,mi,1.0,%
