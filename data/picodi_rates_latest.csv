@@ -46,9 +46,9 @@ date,retailer,igraal_slug,picodi_rate,picodi_rate_type,picodi_url
 2027-01-01,Bricomarche,bricomarche,2.5,%,https://www.picodi.com/pl/bricomarche/offers
 2027-01-01,Byrokko,byrokko,2.4,up_to_%,https://www.picodi.com/pl/byrokko/offers
 2027-01-01,Canal Plus,canalplus,,zł,https://www.picodi.com/pl/nc/offers
-2027-01-01,Carrefour,carrefour,0.9,%,https://www.picodi.com/pl/carrefour/offers
-2027-01-01,Castorama,castorama,2.6,%,https://www.picodi.com/pl/castorama/offers
-2027-01-01,Ceneo,ceneo,0.0,up_to_%,https://www.picodi.com/pl/ceneo/offers
+2027-01-01,Carrefour,carrefour,,not_found,
+2027-01-01,Castorama,castorama,,not_found,
+2027-01-01,Ceneo,ceneo,,not_found,
 2027-01-01,Cobi,cobi,,not_found,
 2027-01-01,Cocolita,cocolita,,not_found,
 2027-01-01,Colorland,colorland,,not_found,

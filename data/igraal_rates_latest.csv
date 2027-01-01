@@ -130,7 +130,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-01,Lacoste,lacoste,8.0,%
 2027-01-01,Lampy.pl,lampy,5.0,%
 2027-01-01,Legimi,legimi,7.0,%
-2027-01-01,LEGO,lego,3.0,%
+2027-01-01,LEGO,lego,6.0,%
 2027-01-01,Leo Express,leoexpress,4.0,%
 2027-01-01,Levi's,levis,5.0,%
 2027-01-01,LG,lg,1.0,%
@@ -153,18 +153,18 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-01,ModnaKiecka.pl,modnakiecka.pl,4.0,%
 2027-01-01,Morele.net,morele,2.0,%
 2027-01-01,Mountain Warehouse,mountainwarehouse,3.0,%
-2027-01-01,Mova,mova,24.0,%
+2027-01-01,Mova,mova,2.0,%
 2027-01-01,MyHeritage DNA,myheritagedna,4.0,%
 2027-01-01,MyProtein,myprotein,10.0,%
 2027-01-01,NAOKO,naoko,5.0,%
 2027-01-01,NEONAIL,neonail,7.0,%
 2027-01-01,Neonet,neonet,2.0,%
 2027-01-01,New Balance,nbsklep,2.0,%
-2027-01-01,Nike,nike,24.0,%
+2027-01-01,Nike,nike,2.0,%
 2027-01-01,NordVPN,nordvpn,25.0,%
 2027-01-01,Norton,norton,24.0,%
 2027-01-01,Notino,notino,3.5,%
-2027-01-01,Novakid,novakid,24.0,%
+2027-01-01,Novakid,novakid,2.0,%
 2027-01-01,OleOle!,oleole,1.0,%
 2027-01-01,Olimp Store,olimp-store,2.5,%
 2027-01-01,Orange,orange,2.0,%
@@ -178,7 +178,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-01,Philips,philips,4.0,%
 2027-01-01,Philips Hue,philips-hue,7.0,%
 2027-01-01,Pitbull,pitbull,5.0,%
-2027-01-01,Play,play,2.0,%
+2027-01-01,Play,play,24.0,%
 2027-01-01,Pleso,plesotherapy,2.0,%
 2027-01-01,Preply,preply,2.0,%
 2027-01-01,Primodo,primodo,5.0,%
@@ -202,13 +202,13 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-01,Sinsay,sinsay,5.0,%
 2027-01-01,Skechers,skechers,8.5,%
 2027-01-01,SkyShowtime,skyshowtime,2.0,%
-2027-01-01,Sony.pl,sony,1.5,%
+2027-01-01,Sony.pl,sony,6.0,%
 2027-01-01,SportStyleStory,sportstylestory,6.0,%
 2027-01-01,Stradivarius,stradivarius,2.0,%
 2027-01-01,Streetstyle24,streetstyle24,4.5,%
 2027-01-01,Stylevana,stylevana,3.0,%
 2027-01-01,Sun & Snow,sun-and-snow,4.5,%
-2027-01-01,Surfshark,surfshark,24.0,%
+2027-01-01,Surfshark,surfshark,2.0,%
 2027-01-01,Świat supli,swiatsupli,2.5,%
 2027-01-01,Tagomago,tagomago,3.0,%
 2027-01-01,Tanie-opony.pl,tanie-opony.pl,1.8,%
@@ -219,7 +219,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-01,Trip.com,trip-com,3.85,%
 2027-01-01,Triverna,triverna,2.0,%
 2027-01-01,Twojemeble.pl,twojemeble.pl,2.7,%
-2027-01-01,Uber,uber,24.0,%
+2027-01-01,Uber,uber,2.0,%
 2027-01-01,Ubisoft,ubisoft,0.2,%
 2027-01-01,Ucando,ucando,4.0,%
 2027-01-01,Udemy,udemy,5.0,%
