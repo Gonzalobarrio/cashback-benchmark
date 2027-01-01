@@ -29,12 +29,12 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-01,ALAB Laboratoria,alab-laboratoria,6.0,%
 2027-01-01,Alibaba,alibaba.com,4.0,%
 2027-01-01,Alpine Pro,alpinepro,4.8,%
-2027-01-01,Amazon,amazon,2.0,%
+2027-01-01,Amazon,amazon,24.0,%
 2027-01-01,Audioteka,audioteka,2.5,%
 2027-01-01,AUTODOC,autodoc,7.0,%
 2027-01-01,AXA Partners,axa-partners,15.0,%
 2027-01-01,Banggood,banggood,6.5,%
-2027-01-01,Bank Pekao,bank-pekao,24.0,%
+2027-01-01,Bank Pekao,bank-pekao,2.0,%
 2027-01-01,Baseus,baseus,4.0,%
 2027-01-01,BasicLab,basiclab,2.0,%
 2027-01-01,BIG STAR,bigstar,2.0,%
@@ -45,7 +45,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-01,Brasty,brasty,2.0,%
 2027-01-01,Bricomarche,bricomarche,3.5,%
 2027-01-01,Byrokko,byrokko,8.0,%
-2027-01-01,Canal Plus,canalplus,24.0,%
+2027-01-01,Canal Plus,canalplus,2.0,%
 2027-01-01,Carrefour,carrefour,2.0,%
 2027-01-01,Castorama,castorama,2.5,%
 2027-01-01,Ceneo,ceneo,0.5,%
@@ -62,7 +62,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-01,DHgate,dhgate,2.0,%
 2027-01-01,DHL,dhl,2.0,%
 2027-01-01,Diablo Chairs,diablochairs,4.0,%
-2027-01-01,Disney+,disneyplus,24.0,%
+2027-01-01,Disney+,disneyplus,2.0,%
 2027-01-01,Drogeria.pl,drogeria.pl,3.0,%
 2027-01-01,Dstreet,dstreet,9.0,%
 2027-01-01,Dyson,dyson,2.5,%
@@ -162,12 +162,12 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-01,New Balance,nbsklep,2.0,%
 2027-01-01,Nike,nike,24.0,%
 2027-01-01,NordVPN,nordvpn,25.0,%
-2027-01-01,Norton,norton,2.0,%
+2027-01-01,Norton,norton,24.0,%
 2027-01-01,Notino,notino,3.5,%
-2027-01-01,Novakid,novakid,2.0,%
+2027-01-01,Novakid,novakid,24.0,%
 2027-01-01,OleOle!,oleole,1.0,%
 2027-01-01,Olimp Store,olimp-store,2.5,%
-2027-01-01,Orange,orange,24.0,%
+2027-01-01,Orange,orange,2.0,%
 2027-01-01,Pan Materac,panmaterac,4.0,%
 2027-01-01,Pandora,pandora,4.0,%
 2027-01-01,Parfumdreams,parfumdreams,12.0,%
@@ -179,7 +179,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-01,Philips Hue,philips-hue,7.0,%
 2027-01-01,Pitbull,pitbull,5.0,%
 2027-01-01,Play,play,2.0,%
-2027-01-01,Pleso,plesotherapy,24.0,%
+2027-01-01,Pleso,plesotherapy,2.0,%
 2027-01-01,Preply,preply,2.0,%
 2027-01-01,Primodo,primodo,5.0,%
 2027-01-01,PRM,prm,6.0,%
@@ -201,14 +201,14 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-01,SharkNinja,ninja,4.0,%
 2027-01-01,Sinsay,sinsay,5.0,%
 2027-01-01,Skechers,skechers,8.5,%
-2027-01-01,SkyShowtime,skyshowtime,24.0,%
-2027-01-01,Sony.pl,sony,6.0,%
+2027-01-01,SkyShowtime,skyshowtime,2.0,%
+2027-01-01,Sony.pl,sony,1.5,%
 2027-01-01,SportStyleStory,sportstylestory,6.0,%
-2027-01-01,Stradivarius,stradivarius,24.0,%
+2027-01-01,Stradivarius,stradivarius,2.0,%
 2027-01-01,Streetstyle24,streetstyle24,4.5,%
 2027-01-01,Stylevana,stylevana,3.0,%
 2027-01-01,Sun & Snow,sun-and-snow,4.5,%
-2027-01-01,Surfshark,surfshark,2.0,%
+2027-01-01,Surfshark,surfshark,24.0,%
 2027-01-01,Świat supli,swiatsupli,2.5,%
 2027-01-01,Tagomago,tagomago,3.0,%
 2027-01-01,Tanie-opony.pl,tanie-opony.pl,1.8,%
@@ -230,14 +230,14 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-01,VidaXL,vidaxl,2.5,%
 2027-01-01,Vision Express,visionexpress,6.3,%
 2027-01-01,Vobis,vobis,1.0,%
-2027-01-01,Wolt,wolt,24.0,%
+2027-01-01,Wolt,wolt,2.0,%
 2027-01-01,Wrangler,wrangler,10.0,%
 2027-01-01,x-kom,x-kom,2.0,%
 2027-01-01,Xiaomi,mi,1.0,%
 2027-01-01,xlmoto,xlmoto,4.0,%
 2027-01-01,Yanosik,yanosik,3.0,%
 2027-01-01,Yves Rocher,yves-rocher,5.0,%
-2027-01-01,Zalando,zalando.pl,24.0,%
+2027-01-01,Zalando,zalando.pl,2.0,%
 2027-01-01,Zelmer,zelmer,3.3,%
 2027-01-01,Znak,znak,3.0,%
 2027-01-01,ZooFaster,krakvet,2.0,%
