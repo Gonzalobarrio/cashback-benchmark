@@ -29,7 +29,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-02,ALAB Laboratoria,alab-laboratoria,6.0,%
 2027-01-02,Alibaba,alibaba.com,4.0,%
 2027-01-02,Alpine Pro,alpinepro,4.8,%
-2027-01-02,Amazon,amazon,2.0,%
+2027-01-02,Amazon,amazon,2.5,%
 2027-01-02,Audioteka,audioteka,2.5,%
 2027-01-02,AUTODOC,autodoc,7.0,%
 2027-01-02,AXA Partners,axa-partners,15.0,%
@@ -37,7 +37,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-02,Bank Pekao,bank-pekao,2.5,%
 2027-01-02,Baseus,baseus,4.0,%
 2027-01-02,BasicLab,basiclab,2.0,%
-2027-01-02,BIG STAR,bigstar,2.0,%
+2027-01-02,BIG STAR,bigstar,2.5,%
 2027-01-02,Bimba Y Lola,bimbaylola,6.0,%
 2027-01-02,Bonprix,bonprix,4.0,%
 2027-01-02,Born2Be,born2be,3.0,%
@@ -62,7 +62,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-02,DHgate,dhgate,2.0,%
 2027-01-02,DHL,dhl,2.5,%
 2027-01-02,Diablo Chairs,diablochairs,4.0,%
-2027-01-02,Disney+,disneyplus,2.0,%
+2027-01-02,Disney+,disneyplus,2.5,%
 2027-01-02,Drogeria.pl,drogeria.pl,3.0,%
 2027-01-02,Dstreet,dstreet,9.0,%
 2027-01-02,Dyson,dyson,2.5,%
@@ -83,7 +83,7 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-02,Eveline,eveline,6.0,%
 2027-01-02,Eventim,eventim,1.0,%
 2027-01-02,eZebra,ezebra,4.0,%
-2027-01-02,Feniko,feniko,2.5,%
+2027-01-02,Feniko,feniko,2.0,%
 2027-01-02,Fera,fera,2.0,%
 2027-01-02,Fielmann,fielmann,6.0,%
 2027-01-02,FlexiSpot,flexispot,4.0,%
@@ -158,16 +158,16 @@ date,retailer,slug,igraal_rate,cashback_type
 2027-01-02,MyProtein,myprotein,10.0,%
 2027-01-02,NAOKO,naoko,5.0,%
 2027-01-02,NEONAIL,neonail,7.0,%
-2027-01-02,Neonet,neonet,2.0,%
+2027-01-02,Neonet,neonet,2.5,%
 2027-01-02,New Balance,nbsklep,2.0,%
 2027-01-02,Nike,nike,2.5,%
 2027-01-02,NordVPN,nordvpn,25.0,%
 2027-01-02,Norton,norton,2.5,%
 2027-01-02,Notino,notino,3.5,%
-2027-01-02,Novakid,novakid,2.0,%
+2027-01-02,Novakid,novakid,2.5,%
 2027-01-02,OleOle!,oleole,1.0,%
 2027-01-02,Olimp Store,olimp-store,2.5,%
-2027-01-02,Orange,orange,2.0,%
+2027-01-02,Orange,orange,2.5,%
 2027-01-02,Pan Materac,panmaterac,4.0,%
 2027-01-02,Pandora,pandora,4.0,%
 2027-01-02,Parfumdreams,parfumdreams,12.0,%
